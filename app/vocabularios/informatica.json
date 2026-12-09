@@ -1,0 +1,210 @@
+{
+ "id": "informatica",
+ "nombre": "Informática y programación",
+ "idiomas": [
+  "es",
+  "en"
+ ],
+ "licencia": "MIT (forma parte de esta aplicación)",
+ "terminos": [
+  {
+   "es": "programación orientada a objetos",
+   "en": "object-oriented programming"
+  },
+  {
+   "es": "lenguaje de programación",
+   "en": "programming language",
+   "es_plural": "lenguajes de programación",
+   "en_plural": "programming languages"
+  },
+  {
+   "es": "estructura de datos",
+   "en": "data structure",
+   "es_plural": "estructuras de datos",
+   "en_plural": "data structures"
+  },
+  {
+   "es": "algoritmo",
+   "en": "algorithm",
+   "es_plural": "algoritmos",
+   "en_plural": "algorithms"
+  },
+  {
+   "es": "complejidad algorítmica",
+   "en": "algorithmic complexity"
+  },
+  {
+   "es": "recursividad",
+   "en": "recursion"
+  },
+  {
+   "es": "árbol binario",
+   "en": "binary tree",
+   "es_plural": "árboles binarios",
+   "en_plural": "binary trees"
+  },
+  {
+   "es": "herencia",
+   "en": "inheritance"
+  },
+  {
+   "es": "encapsulamiento",
+   "en": "encapsulation"
+  },
+  {
+   "es": "polimorfismo",
+   "en": "polymorphism"
+  },
+  {
+   "es": "compilador",
+   "en": "compiler",
+   "es_plural": "compiladores",
+   "en_plural": "compilers"
+  },
+  {
+   "es": "intérprete",
+   "en": "interpreter",
+   "es_plural": "intérpretes",
+   "en_plural": "interpreters"
+  },
+  {
+   "es": "depurador",
+   "en": "debugger"
+  },
+  {
+   "es": "depuración",
+   "en": "debugging"
+  },
+  {
+   "es": "bucle",
+   "en": "loop",
+   "es_plural": "bucles",
+   "en_plural": "loops"
+  },
+  {
+   "es": "variable",
+   "en": "variable",
+   "es_plural": "variables",
+   "en_plural": "variables"
+  },
+  {
+   "es": "función",
+   "en": "function",
+   "es_plural": "funciones",
+   "en_plural": "functions"
+  },
+  {
+   "es": "condicional",
+   "en": "conditional"
+  },
+  {
+   "es": "código fuente",
+   "en": "source code"
+  },
+  {
+   "es": "repositorio",
+   "en": "repository",
+   "es_plural": "repositorios",
+   "en_plural": "repositories"
+  },
+  {
+   "es": "control de versiones",
+   "en": "version control"
+  },
+  {
+   "es": "base de datos",
+   "en": "database",
+   "es_plural": "bases de datos",
+   "en_plural": "databases"
+  },
+  {
+   "es": "consulta",
+   "en": "query",
+   "es_plural": "consultas",
+   "en_plural": "queries"
+  },
+  {
+   "es": "servidor",
+   "en": "server",
+   "es_plural": "servidores",
+   "en_plural": "servers"
+  },
+  {
+   "es": "protocolo",
+   "en": "protocol",
+   "es_plural": "protocolos",
+   "en_plural": "protocols"
+  },
+  {
+   "es": "dirección IP",
+   "en": "IP address",
+   "es_plural": "direcciones IP",
+   "en_plural": "IP addresses"
+  },
+  {
+   "es": "red local",
+   "en": "local area network"
+  },
+  {
+   "es": "sistema operativo",
+   "en": "operating system",
+   "es_plural": "sistemas operativos",
+   "en_plural": "operating systems"
+  },
+  {
+   "es": "procesador",
+   "en": "processor",
+   "es_plural": "procesadores",
+   "en_plural": "processors"
+  },
+  {
+   "es": "memoria RAM",
+   "en": "RAM"
+  },
+  {
+   "es": "hilo de ejecución",
+   "en": "thread",
+   "es_plural": "hilos de ejecución",
+   "en_plural": "threads",
+   "solo_es": true
+  },
+  {
+   "es": "ciberseguridad",
+   "en": "cybersecurity"
+  },
+  {
+   "es": "cifrado",
+   "en": "encryption"
+  },
+  {
+   "es": "copia de seguridad",
+   "en": "backup",
+   "es_plural": "copias de seguridad",
+   "en_plural": "backups"
+  },
+  {
+   "es": "API",
+   "en": "API"
+  },
+  {
+   "es": "SQL",
+   "en": "SQL"
+  },
+  {
+   "es": "Python",
+   "en": "Python"
+  },
+  {
+   "es": "Java",
+   "en": "Java"
+  },
+  {
+   "es": "JavaScript",
+   "en": "JavaScript"
+  },
+  {
+   "es": "HTML",
+   "en": "HTML"
+  }
+ ]
+}

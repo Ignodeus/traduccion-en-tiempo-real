@@ -1,0 +1,8 @@
+# Dependencias de la aplicación (todas software libre; ver README, sección Licencias).
+# Versiones fijadas para que la instalación sea reproducible.
+faster-whisper==1.2.1
+ctranslate2==4.9.2
+sentencepiece==0.2.3
+SoundCard==0.4.6
+numpy>=2.1,<3
+PySide6-Essentials==6.12.1

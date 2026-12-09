@@ -1,0 +1,6 @@
+# Entorno SOLO para convertir modelos OPUS-MT a CTranslate2 durante la instalación.
+# No se usa mientras la aplicación transcribe o traduce.
+# PyTorch se instala aparte desde el índice oficial de CPU (ver instalar_conversor.bat).
+ctranslate2==4.9.2
+transformers>=4.50
+sentencepiece==0.2.3

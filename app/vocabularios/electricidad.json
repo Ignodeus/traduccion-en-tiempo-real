@@ -1,0 +1,267 @@
+{
+ "id": "electricidad",
+ "nombre": "Electricidad y electromagnetismo",
+ "idiomas": [
+  "es",
+  "en"
+ ],
+ "licencia": "MIT (forma parte de esta aplicación)",
+ "terminos": [
+  {
+   "es": "electroimán",
+   "en": "electromagnet",
+   "es_plural": "electroimanes",
+   "en_plural": "electromagnets"
+  },
+  {
+   "es": "electromagnetismo",
+   "en": "electromagnetism"
+  },
+  {
+   "es": "inducción electromagnética",
+   "en": "electromagnetic induction"
+  },
+  {
+   "es": "fuerza electromotriz",
+   "en": "electromotive force"
+  },
+  {
+   "es": "campo magnético",
+   "en": "magnetic field",
+   "es_plural": "campos magnéticos",
+   "en_plural": "magnetic fields"
+  },
+  {
+   "es": "campo eléctrico",
+   "en": "electric field",
+   "es_plural": "campos eléctricos",
+   "en_plural": "electric fields"
+  },
+  {
+   "es": "flujo magnético",
+   "en": "magnetic flux"
+  },
+  {
+   "es": "bobina",
+   "en": "coil",
+   "es_plural": "bobinas",
+   "en_plural": "coils"
+  },
+  {
+   "es": "espira",
+   "en": "turn",
+   "es_plural": "espiras",
+   "en_plural": "turns",
+   "solo_es": true
+  },
+  {
+   "es": "devanado del estator",
+   "en": "stator winding",
+   "es_plural": "devanados del estator",
+   "en_plural": "stator windings"
+  },
+  {
+   "es": "devanado del rotor",
+   "en": "rotor winding",
+   "es_plural": "devanados del rotor",
+   "en_plural": "rotor windings"
+  },
+  {
+   "es": "devanado",
+   "en": "winding",
+   "es_plural": "devanados",
+   "en_plural": "windings"
+  },
+  {
+   "es": "bobinado",
+   "en": "winding",
+   "es_plural": "bobinados",
+   "en_plural": "windings",
+   "solo_es": true
+  },
+  {
+   "es": "imán",
+   "en": "magnet",
+   "es_plural": "imanes",
+   "en_plural": "magnets"
+  },
+  {
+   "es": "polo norte",
+   "en": "north pole"
+  },
+  {
+   "es": "polo sur",
+   "en": "south pole"
+  },
+  {
+   "es": "ley de Faraday",
+   "en": "Faraday's law"
+  },
+  {
+   "es": "ley de Lenz",
+   "en": "Lenz's law"
+  },
+  {
+   "es": "ley de Ohm",
+   "en": "Ohm's law"
+  },
+  {
+   "es": "ley de Ampère",
+   "en": "Ampère's law"
+  },
+  {
+   "es": "permeabilidad magnética",
+   "en": "magnetic permeability"
+  },
+  {
+   "es": "corriente alterna",
+   "en": "alternating current"
+  },
+  {
+   "es": "corriente continua",
+   "en": "direct current"
+  },
+  {
+   "es": "estator",
+   "en": "stator",
+   "es_plural": "estatores",
+   "en_plural": "stators"
+  },
+  {
+   "es": "rotor",
+   "en": "rotor",
+   "es_plural": "rotores",
+   "en_plural": "rotors"
+  },
+  {
+   "es": "motor eléctrico",
+   "en": "electric motor",
+   "es_plural": "motores eléctricos",
+   "en_plural": "electric motors"
+  },
+  {
+   "es": "transformador",
+   "en": "transformer",
+   "es_plural": "transformadores",
+   "en_plural": "transformers"
+  },
+  {
+   "es": "generador",
+   "en": "generator",
+   "es_plural": "generadores",
+   "en_plural": "generators"
+  },
+  {
+   "es": "alternador",
+   "en": "alternator",
+   "es_plural": "alternadores",
+   "en_plural": "alternators"
+  },
+  {
+   "es": "dinamo",
+   "en": "dynamo",
+   "es_plural": "dinamos",
+   "en_plural": "dynamos"
+  },
+  {
+   "es": "condensador",
+   "en": "capacitor",
+   "es_plural": "condensadores",
+   "en_plural": "capacitors"
+  },
+  {
+   "es": "inductancia",
+   "en": "inductance"
+  },
+  {
+   "es": "impedancia",
+   "en": "impedance"
+  },
+  {
+   "es": "reactancia",
+   "en": "reactance"
+  },
+  {
+   "es": "resistencia eléctrica",
+   "en": "electrical resistance"
+  },
+  {
+   "es": "diferencia de potencial",
+   "en": "potential difference"
+  },
+  {
+   "es": "potencia activa",
+   "en": "active power"
+  },
+  {
+   "es": "potencia reactiva",
+   "en": "reactive power"
+  },
+  {
+   "es": "factor de potencia",
+   "en": "power factor"
+  },
+  {
+   "es": "trifásico",
+   "en": "three-phase"
+  },
+  {
+   "es": "monofásico",
+   "en": "single-phase"
+  },
+  {
+   "es": "cortocircuito",
+   "en": "short circuit",
+   "es_plural": "cortocircuitos",
+   "en_plural": "short circuits"
+  },
+  {
+   "es": "puesta a tierra",
+   "en": "grounding"
+  },
+  {
+   "es": "conductor eléctrico",
+   "en": "electrical conductor",
+   "es_plural": "conductores eléctricos",
+   "en_plural": "electrical conductors"
+  },
+  {
+   "es": "aislante",
+   "en": "insulator",
+   "es_plural": "aislantes",
+   "en_plural": "insulators"
+  },
+  {
+   "es": "voltio",
+   "en": "volt",
+   "es_plural": "voltios",
+   "en_plural": "volts"
+  },
+  {
+   "es": "amperio",
+   "en": "ampere",
+   "es_plural": "amperios",
+   "en_plural": "amperes"
+  },
+  {
+   "es": "ohmio",
+   "en": "ohm",
+   "es_plural": "ohmios",
+   "en_plural": "ohms"
+  },
+  {
+   "es": "vatio",
+   "en": "watt",
+   "es_plural": "vatios",
+   "en_plural": "watts"
+  },
+  {
+   "es": "henrio",
+   "en": "henry"
+  },
+  {
+   "es": "tesla",
+   "en": "tesla"
+  }
+ ]
+}

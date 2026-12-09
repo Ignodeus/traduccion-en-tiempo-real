@@ -1,0 +1,213 @@
+{
+ "id": "automatizacion",
+ "nombre": "Automatización y control",
+ "idiomas": [
+  "es",
+  "en"
+ ],
+ "licencia": "MIT (forma parte de esta aplicación)",
+ "terminos": [
+  {
+   "es": "autómata programable",
+   "en": "programmable logic controller",
+   "es_plural": "autómatas programables",
+   "en_plural": "programmable logic controllers"
+  },
+  {
+   "es": "PLC",
+   "en": "PLC"
+  },
+  {
+   "es": "encoder absoluto",
+   "en": "absolute encoder"
+  },
+  {
+   "es": "encoder incremental",
+   "en": "incremental encoder"
+  },
+  {
+   "es": "encoder",
+   "en": "encoder",
+   "es_plural": "encoders",
+   "en_plural": "encoders"
+  },
+  {
+   "es": "codificador rotativo",
+   "en": "rotary encoder"
+  },
+  {
+   "es": "servomotor",
+   "en": "servomotor",
+   "es_plural": "servomotores",
+   "en_plural": "servomotors"
+  },
+  {
+   "es": "motor paso a paso",
+   "en": "stepper motor",
+   "es_plural": "motores paso a paso",
+   "en_plural": "stepper motors"
+  },
+  {
+   "es": "variador de frecuencia",
+   "en": "variable frequency drive",
+   "es_plural": "variadores de frecuencia",
+   "en_plural": "variable frequency drives"
+  },
+  {
+   "es": "controlador PID",
+   "en": "PID controller"
+  },
+  {
+   "es": "lazo cerrado",
+   "en": "closed loop"
+  },
+  {
+   "es": "lazo abierto",
+   "en": "open loop"
+  },
+  {
+   "es": "realimentación",
+   "en": "feedback"
+  },
+  {
+   "es": "valor de consigna",
+   "en": "setpoint"
+  },
+  {
+   "es": "sensor inductivo",
+   "en": "inductive sensor",
+   "es_plural": "sensores inductivos",
+   "en_plural": "inductive sensors"
+  },
+  {
+   "es": "sensor capacitivo",
+   "en": "capacitive sensor",
+   "es_plural": "sensores capacitivos",
+   "en_plural": "capacitive sensors"
+  },
+  {
+   "es": "sensor fotoeléctrico",
+   "en": "photoelectric sensor",
+   "es_plural": "sensores fotoeléctricos",
+   "en_plural": "photoelectric sensors"
+  },
+  {
+   "es": "detector de proximidad",
+   "en": "proximity sensor"
+  },
+  {
+   "es": "final de carrera",
+   "en": "limit switch",
+   "es_plural": "finales de carrera",
+   "en_plural": "limit switches"
+  },
+  {
+   "es": "sensor",
+   "en": "sensor",
+   "es_plural": "sensores",
+   "en_plural": "sensors"
+  },
+  {
+   "es": "actuador",
+   "en": "actuator",
+   "es_plural": "actuadores",
+   "en_plural": "actuators"
+  },
+  {
+   "es": "electroválvula",
+   "en": "solenoid valve",
+   "es_plural": "electroválvulas",
+   "en_plural": "solenoid valves"
+  },
+  {
+   "es": "cilindro neumático",
+   "en": "pneumatic cylinder",
+   "es_plural": "cilindros neumáticos",
+   "en_plural": "pneumatic cylinders"
+  },
+  {
+   "es": "neumática",
+   "en": "pneumatics"
+  },
+  {
+   "es": "hidráulica",
+   "en": "hydraulics"
+  },
+  {
+   "es": "compresor",
+   "en": "compressor",
+   "es_plural": "compresores",
+   "en_plural": "compressors"
+  },
+  {
+   "es": "contactor",
+   "en": "contactor",
+   "es_plural": "contactores",
+   "en_plural": "contactors"
+  },
+  {
+   "es": "relé térmico",
+   "en": "thermal overload relay"
+  },
+  {
+   "es": "guardamotor",
+   "en": "motor protection circuit breaker"
+  },
+  {
+   "es": "pulsador",
+   "en": "push button",
+   "es_plural": "pulsadores",
+   "en_plural": "push buttons"
+  },
+  {
+   "es": "parada de emergencia",
+   "en": "emergency stop"
+  },
+  {
+   "es": "diagrama de contactos",
+   "en": "ladder diagram"
+  },
+  {
+   "es": "GRAFCET",
+   "en": "GRAFCET"
+  },
+  {
+   "es": "entrada digital",
+   "en": "digital input",
+   "es_plural": "entradas digitales",
+   "en_plural": "digital inputs"
+  },
+  {
+   "es": "salida digital",
+   "en": "digital output",
+   "es_plural": "salidas digitales",
+   "en_plural": "digital outputs"
+  },
+  {
+   "es": "SCADA",
+   "en": "SCADA"
+  },
+  {
+   "es": "HMI",
+   "en": "HMI"
+  },
+  {
+   "es": "robot industrial",
+   "en": "industrial robot",
+   "es_plural": "robots industriales",
+   "en_plural": "industrial robots"
+  },
+  {
+   "es": "par motor",
+   "en": "torque"
+  },
+  {
+   "es": "velocidad angular",
+   "en": "angular velocity"
+  },
+  {
+   "es": "resolución",
+   "en": "resolution"
+  }
+ ]
+}

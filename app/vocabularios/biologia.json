@@ -1,0 +1,179 @@
+{
+ "id": "biologia",
+ "nombre": "Biología",
+ "idiomas": [
+  "es",
+  "en"
+ ],
+ "licencia": "MIT (forma parte de esta aplicación)",
+ "terminos": [
+  {
+   "es": "ciclo de Krebs",
+   "en": "Krebs cycle"
+  },
+  {
+   "es": "respiración celular",
+   "en": "cellular respiration"
+  },
+  {
+   "es": "membrana celular",
+   "en": "cell membrane"
+  },
+  {
+   "es": "núcleo celular",
+   "en": "cell nucleus"
+  },
+  {
+   "es": "selección natural",
+   "en": "natural selection"
+  },
+  {
+   "es": "sistema nervioso",
+   "en": "nervous system"
+  },
+  {
+   "es": "fotosíntesis",
+   "en": "photosynthesis"
+  },
+  {
+   "es": "glucólisis",
+   "en": "glycolysis"
+  },
+  {
+   "es": "mitocondria",
+   "en": "mitochondrion",
+   "es_plural": "mitocondrias",
+   "en_plural": "mitochondria"
+  },
+  {
+   "es": "cloroplasto",
+   "en": "chloroplast",
+   "es_plural": "cloroplastos",
+   "en_plural": "chloroplasts"
+  },
+  {
+   "es": "ribosoma",
+   "en": "ribosome",
+   "es_plural": "ribosomas",
+   "en_plural": "ribosomes"
+  },
+  {
+   "es": "célula",
+   "en": "cell",
+   "es_plural": "células",
+   "en_plural": "cells"
+  },
+  {
+   "es": "ADN",
+   "en": "DNA"
+  },
+  {
+   "es": "ARN",
+   "en": "RNA"
+  },
+  {
+   "es": "gen",
+   "en": "gene",
+   "es_plural": "genes",
+   "en_plural": "genes"
+  },
+  {
+   "es": "cromosoma",
+   "en": "chromosome",
+   "es_plural": "cromosomas",
+   "en_plural": "chromosomes"
+  },
+  {
+   "es": "mitosis",
+   "en": "mitosis"
+  },
+  {
+   "es": "meiosis",
+   "en": "meiosis"
+  },
+  {
+   "es": "proteína",
+   "en": "protein",
+   "es_plural": "proteínas",
+   "en_plural": "proteins"
+  },
+  {
+   "es": "enzima",
+   "en": "enzyme",
+   "es_plural": "enzimas",
+   "en_plural": "enzymes"
+  },
+  {
+   "es": "metabolismo",
+   "en": "metabolism"
+  },
+  {
+   "es": "homeostasis",
+   "en": "homeostasis"
+  },
+  {
+   "es": "evolución",
+   "en": "evolution"
+  },
+  {
+   "es": "ecosistema",
+   "en": "ecosystem",
+   "es_plural": "ecosistemas",
+   "en_plural": "ecosystems"
+  },
+  {
+   "es": "bacteria",
+   "en": "bacterium",
+   "es_plural": "bacterias",
+   "en_plural": "bacteria"
+  },
+  {
+   "es": "virus",
+   "en": "virus"
+  },
+  {
+   "es": "tejido",
+   "en": "tissue",
+   "es_plural": "tejidos",
+   "en_plural": "tissues"
+  },
+  {
+   "es": "órgano",
+   "en": "organ",
+   "es_plural": "órganos",
+   "en_plural": "organs"
+  },
+  {
+   "es": "neurona",
+   "en": "neuron",
+   "es_plural": "neuronas",
+   "en_plural": "neurons"
+  },
+  {
+   "es": "hormona",
+   "en": "hormone",
+   "es_plural": "hormonas",
+   "en_plural": "hormones"
+  },
+  {
+   "es": "genotipo",
+   "en": "genotype"
+  },
+  {
+   "es": "fenotipo",
+   "en": "phenotype"
+  },
+  {
+   "es": "alelo",
+   "en": "allele",
+   "es_plural": "alelos",
+   "en_plural": "alleles"
+  },
+  {
+   "es": "mutación",
+   "en": "mutation",
+   "es_plural": "mutaciones",
+   "en_plural": "mutations"
+  }
+ ]
+}

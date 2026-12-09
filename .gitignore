@@ -1,0 +1,49 @@
+# --- Entornos de Python (se crean con iniciar.bat / instalar_conversor.bat) ---
+.venv/
+.venv-conversor/
+venv/
+env/
+
+# --- Archivos generados por Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# --- Modelos descargados (pesados; cada usuario los descarga y verifica) ---
+# Se publica solo modelos/manifiesto.json, la lista de modelos aprobados.
+modelos/asr/
+modelos/traduccion/
+*.part
+
+# --- Datos personales del usuario: ajustes, glosario y transcripciones ---
+datos/
+exportaciones/
+
+# --- Compilación local de ctranslate2 (herramientas/compilar_ctranslate2.bat) ---
+compilacion/
+ruedas/
+*.whl
+
+# --- Posibles secretos (la app no los usa, pero por seguridad) ---
+.env
+.env.*
+*.pem
+*.key
+
+# --- Registros y temporales ---
+*.log
+*.tmp
+
+# --- Editores y sistema operativo ---
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store

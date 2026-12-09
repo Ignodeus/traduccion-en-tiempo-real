@@ -1,0 +1,199 @@
+{
+ "id": "electronica",
+ "nombre": "Electrónica",
+ "idiomas": [
+  "es",
+  "en"
+ ],
+ "licencia": "MIT (forma parte de esta aplicación)",
+ "terminos": [
+  {
+   "es": "amplificador operacional",
+   "en": "operational amplifier",
+   "es_plural": "amplificadores operacionales",
+   "en_plural": "operational amplifiers"
+  },
+  {
+   "es": "microcontrolador",
+   "en": "microcontroller",
+   "es_plural": "microcontroladores",
+   "en_plural": "microcontrollers"
+  },
+  {
+   "es": "circuito integrado",
+   "en": "integrated circuit",
+   "es_plural": "circuitos integrados",
+   "en_plural": "integrated circuits"
+  },
+  {
+   "es": "placa de circuito impreso",
+   "en": "printed circuit board"
+  },
+  {
+   "es": "optoacoplador",
+   "en": "optocoupler",
+   "es_plural": "optoacopladores",
+   "en_plural": "optocouplers"
+  },
+  {
+   "es": "tiristor",
+   "en": "thyristor",
+   "es_plural": "tiristores",
+   "en_plural": "thyristors"
+  },
+  {
+   "es": "fotodiodo",
+   "en": "photodiode",
+   "es_plural": "fotodiodos",
+   "en_plural": "photodiodes"
+  },
+  {
+   "es": "diodo",
+   "en": "diode",
+   "es_plural": "diodos",
+   "en_plural": "diodes"
+  },
+  {
+   "es": "transistor",
+   "en": "transistor",
+   "es_plural": "transistores",
+   "en_plural": "transistors"
+  },
+  {
+   "es": "semiconductor",
+   "en": "semiconductor",
+   "es_plural": "semiconductores",
+   "en_plural": "semiconductors"
+  },
+  {
+   "es": "rectificador",
+   "en": "rectifier",
+   "es_plural": "rectificadores",
+   "en_plural": "rectifiers"
+  },
+  {
+   "es": "puente de diodos",
+   "en": "diode bridge"
+  },
+  {
+   "es": "regulador de tensión",
+   "en": "voltage regulator"
+  },
+  {
+   "es": "divisor de tensión",
+   "en": "voltage divider"
+  },
+  {
+   "es": "tensión de alimentación",
+   "en": "supply voltage"
+  },
+  {
+   "es": "polarización",
+   "en": "biasing"
+  },
+  {
+   "es": "osciloscopio",
+   "en": "oscilloscope",
+   "es_plural": "osciloscopios",
+   "en_plural": "oscilloscopes"
+  },
+  {
+   "es": "multímetro",
+   "en": "multimeter",
+   "es_plural": "multímetros",
+   "en_plural": "multimeters"
+  },
+  {
+   "es": "polímetro",
+   "en": "multimeter",
+   "es_plural": "polímetros",
+   "en_plural": "multimeters"
+  },
+  {
+   "es": "protoboard",
+   "en": "breadboard"
+  },
+  {
+   "es": "relé",
+   "en": "relay",
+   "es_plural": "relés",
+   "en_plural": "relays"
+  },
+  {
+   "es": "resistencia",
+   "en": "resistor",
+   "es_plural": "resistencias",
+   "en_plural": "resistors"
+  },
+  {
+   "es": "condensador electrolítico",
+   "en": "electrolytic capacitor"
+  },
+  {
+   "es": "puerta lógica",
+   "en": "logic gate",
+   "es_plural": "puertas lógicas",
+   "en_plural": "logic gates"
+  },
+  {
+   "es": "biestable",
+   "en": "flip-flop",
+   "es_plural": "biestables",
+   "en_plural": "flip-flops"
+  },
+  {
+   "es": "señal analógica",
+   "en": "analog signal"
+  },
+  {
+   "es": "señal digital",
+   "en": "digital signal"
+  },
+  {
+   "es": "convertidor analógico-digital",
+   "en": "analog-to-digital converter"
+  },
+  {
+   "es": "modulación por ancho de pulso",
+   "en": "pulse-width modulation"
+  },
+  {
+   "es": "frecuencia de muestreo",
+   "en": "sampling rate"
+  },
+  {
+   "es": "filtro paso bajo",
+   "en": "low-pass filter"
+  },
+  {
+   "es": "filtro paso alto",
+   "en": "high-pass filter"
+  },
+  {
+   "es": "oscilador",
+   "en": "oscillator",
+   "es_plural": "osciladores",
+   "en_plural": "oscillators"
+  },
+  {
+   "es": "cristal de cuarzo",
+   "en": "quartz crystal"
+  },
+  {
+   "es": "ganancia",
+   "en": "gain"
+  },
+  {
+   "es": "soldador de estaño",
+   "en": "soldering iron"
+  },
+  {
+   "es": "MOSFET",
+   "en": "MOSFET"
+  },
+  {
+   "es": "LED",
+   "en": "LED"
+  }
+ ]
+}

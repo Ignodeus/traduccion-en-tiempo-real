@@ -1,0 +1,184 @@
+{
+ "id": "quimica",
+ "nombre": "Química",
+ "idiomas": [
+  "es",
+  "en"
+ ],
+ "licencia": "MIT (forma parte de esta aplicación)",
+ "terminos": [
+  {
+   "es": "enlace covalente",
+   "en": "covalent bond",
+   "es_plural": "enlaces covalentes",
+   "en_plural": "covalent bonds"
+  },
+  {
+   "es": "enlace iónico",
+   "en": "ionic bond",
+   "es_plural": "enlaces iónicos",
+   "en_plural": "ionic bonds"
+  },
+  {
+   "es": "tabla periódica",
+   "en": "periodic table"
+  },
+  {
+   "es": "número atómico",
+   "en": "atomic number"
+  },
+  {
+   "es": "masa atómica",
+   "en": "atomic mass"
+  },
+  {
+   "es": "estequiometría",
+   "en": "stoichiometry"
+  },
+  {
+   "es": "equilibrio químico",
+   "en": "chemical equilibrium"
+  },
+  {
+   "es": "reacción química",
+   "en": "chemical reaction",
+   "es_plural": "reacciones químicas",
+   "en_plural": "chemical reactions"
+  },
+  {
+   "es": "compuesto orgánico",
+   "en": "organic compound",
+   "es_plural": "compuestos orgánicos",
+   "en_plural": "organic compounds"
+  },
+  {
+   "es": "hidrocarburo",
+   "en": "hydrocarbon",
+   "es_plural": "hidrocarburos",
+   "en_plural": "hydrocarbons"
+  },
+  {
+   "es": "átomo",
+   "en": "atom",
+   "es_plural": "átomos",
+   "en_plural": "atoms"
+  },
+  {
+   "es": "molécula",
+   "en": "molecule",
+   "es_plural": "moléculas",
+   "en_plural": "molecules"
+  },
+  {
+   "es": "electrón",
+   "en": "electron",
+   "es_plural": "electrones",
+   "en_plural": "electrons"
+  },
+  {
+   "es": "protón",
+   "en": "proton",
+   "es_plural": "protones",
+   "en_plural": "protons"
+  },
+  {
+   "es": "neutrón",
+   "en": "neutron",
+   "es_plural": "neutrones",
+   "en_plural": "neutrons"
+  },
+  {
+   "es": "ion",
+   "en": "ion",
+   "es_plural": "iones",
+   "en_plural": "ions"
+  },
+  {
+   "es": "isótopo",
+   "en": "isotope",
+   "es_plural": "isótopos",
+   "en_plural": "isotopes"
+  },
+  {
+   "es": "mol",
+   "en": "mole",
+   "es_plural": "moles",
+   "en_plural": "moles"
+  },
+  {
+   "es": "molaridad",
+   "en": "molarity"
+  },
+  {
+   "es": "disolución",
+   "en": "solution",
+   "es_plural": "disoluciones",
+   "en_plural": "solutions",
+   "solo_es": true
+  },
+  {
+   "es": "soluto",
+   "en": "solute"
+  },
+  {
+   "es": "disolvente",
+   "en": "solvent"
+  },
+  {
+   "es": "reactivo",
+   "en": "reactant",
+   "es_plural": "reactivos",
+   "en_plural": "reactants"
+  },
+  {
+   "es": "catalizador",
+   "en": "catalyst",
+   "es_plural": "catalizadores",
+   "en_plural": "catalysts"
+  },
+  {
+   "es": "oxidación",
+   "en": "oxidation"
+  },
+  {
+   "es": "reducción",
+   "en": "reduction"
+  },
+  {
+   "es": "ácido",
+   "en": "acid",
+   "es_plural": "ácidos",
+   "en_plural": "acids"
+  },
+  {
+   "es": "pH",
+   "en": "pH"
+  },
+  {
+   "es": "valoración ácido-base",
+   "en": "acid-base titration"
+  },
+  {
+   "es": "entalpía",
+   "en": "enthalpy"
+  },
+  {
+   "es": "electrolisis",
+   "en": "electrolysis"
+  },
+  {
+   "es": "precipitado",
+   "en": "precipitate"
+  },
+  {
+   "es": "valencia",
+   "en": "valence"
+  },
+  {
+   "es": "polímero",
+   "en": "polymer",
+   "es_plural": "polímeros",
+   "en_plural": "polymers"
+  }
+ ]
+}

@@ -1,0 +1,1880 @@
+{
+ "formato": 1,
+ "generado": "2026-12-09",
+ "nota": "Generado por herramientas/generar_manifiesto.py. Hashes: sha256 (archivos LFS) o git_sha1 (blob de git).",
+ "asr": [
+  {
+   "id": "whisper-tiny",
+   "nombre": "Whisper tiny",
+   "repo": "Systran/faster-whisper-tiny",
+   "revision": "d90ca5fe260221311c53c58e660288d3deb8d356",
+   "licencia": "MIT",
+   "licencia_fuente": "https://huggingface.co/Systran/faster-whisper-tiny",
+   "licencia_pesos_origen": "OpenAI Whisper: código y pesos bajo MIT (https://github.com/openai/whisper#license)",
+   "ram_gb": 0.6,
+   "velocidad": 5,
+   "calidad": 1,
+   "nota": "Muy rápido, calidad baja. Solo para equipos muy limitados o pruebas.",
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 1991,
+     "git_sha1": "7e9bc5761a3e88762273fb1011479f2e501266c4"
+    },
+    {
+     "path": "config.json",
+     "size": 2249,
+     "git_sha1": "3baa18e2b321a2f489614607852a729fcd516480"
+    },
+    {
+     "path": "model.bin",
+     "size": 75538270,
+     "sha256": "dcb76c6586fc06cbdac6dd21f14cfd129cc4cdd9dce19bf4ffa62e59cbe6e6d1"
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 2203239,
+     "git_sha1": "7818adb6de9fa3064d3ff81226fdd675be1f6344"
+    },
+    {
+     "path": "vocabulary.txt",
+     "size": 459861,
+     "git_sha1": "c9074644d9d1205686f16d411564729461324b75"
+    }
+   ]
+  },
+  {
+   "id": "whisper-base",
+   "nombre": "Whisper base",
+   "repo": "Systran/faster-whisper-base",
+   "revision": "ebe41f70d5b6dfa9166e2c581c45c9c0cfc57b66",
+   "licencia": "MIT",
+   "licencia_fuente": "https://huggingface.co/Systran/faster-whisper-base",
+   "licencia_pesos_origen": "OpenAI Whisper: código y pesos bajo MIT (https://github.com/openai/whisper#license)",
+   "ram_gb": 0.8,
+   "velocidad": 4,
+   "calidad": 2,
+   "nota": "Rápido. Comete errores con acentos, nombres propios y euskera.",
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 1991,
+     "git_sha1": "cddfec65ffb3e3df45d2234f09f3d261bf9a9c0a"
+    },
+    {
+     "path": "config.json",
+     "size": 2309,
+     "git_sha1": "867cf1a0fece1394e01d55e287ba2f09a577c046"
+    },
+    {
+     "path": "model.bin",
+     "size": 145217532,
+     "sha256": "d01c3014881c9c6f3133c182f3d2887eb6ca1c789a7538c5c007196857a0a6a9"
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 2203239,
+     "git_sha1": "7818adb6de9fa3064d3ff81226fdd675be1f6344"
+    },
+    {
+     "path": "vocabulary.txt",
+     "size": 459861,
+     "git_sha1": "c9074644d9d1205686f16d411564729461324b75"
+    }
+   ]
+  },
+  {
+   "id": "whisper-small",
+   "nombre": "Whisper small",
+   "repo": "Systran/faster-whisper-small",
+   "revision": "536b0662742c02347bc0e980a01041f333bce120",
+   "licencia": "MIT",
+   "licencia_fuente": "https://huggingface.co/Systran/faster-whisper-small",
+   "licencia_pesos_origen": "OpenAI Whisper: código y pesos bajo MIT (https://github.com/openai/whisper#license)",
+   "ram_gb": 1.5,
+   "velocidad": 3,
+   "calidad": 3,
+   "nota": "Equilibrado. Recomendado para portátiles con 16 GB de RAM.",
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 1998,
+     "git_sha1": "16511f6106ead2fbc3a1480957a217c2661a5a98"
+    },
+    {
+     "path": "config.json",
+     "size": 2370,
+     "git_sha1": "e5047537059bd8f182d9ca64c470201585015187"
+    },
+    {
+     "path": "model.bin",
+     "size": 483546902,
+     "sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671"
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 2203239,
+     "git_sha1": "7818adb6de9fa3064d3ff81226fdd675be1f6344"
+    },
+    {
+     "path": "vocabulary.txt",
+     "size": 459861,
+     "git_sha1": "c9074644d9d1205686f16d411564729461324b75"
+    }
+   ]
+  },
+  {
+   "id": "whisper-medium",
+   "nombre": "Whisper medium",
+   "repo": "Systran/faster-whisper-medium",
+   "revision": "08e178d48790749d25932bbc082711ddcfdfbc4f",
+   "licencia": "MIT",
+   "licencia_fuente": "https://huggingface.co/Systran/faster-whisper-medium",
+   "licencia_pesos_origen": "OpenAI Whisper: código y pesos bajo MIT (https://github.com/openai/whisper#license)",
+   "ram_gb": 3.0,
+   "velocidad": 2,
+   "calidad": 4,
+   "nota": "Mejor calidad; en CPU puede ir con retraso en equipos de 4 núcleos.",
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 2005,
+     "git_sha1": "68a6ff5e20f337a8b4e27e4ea4cca73afb9a40fb"
+    },
+    {
+     "path": "config.json",
+     "size": 2257,
+     "git_sha1": "242aa06a480a7b5509375c645097e87af5136774"
+    },
+    {
+     "path": "model.bin",
+     "size": 1527906378,
+     "sha256": "9b45e1009dcc4ab601eff815b61d80e60ce3fd8c74c1a14f4a282258286b51ae"
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 2203239,
+     "git_sha1": "7818adb6de9fa3064d3ff81226fdd675be1f6344"
+    },
+    {
+     "path": "vocabulary.txt",
+     "size": 459861,
+     "git_sha1": "c9074644d9d1205686f16d411564729461324b75"
+    }
+   ]
+  },
+  {
+   "id": "whisper-large-v3-turbo",
+   "nombre": "Whisper large-v3-turbo",
+   "repo": "dropbox-dash/faster-whisper-large-v3-turbo",
+   "revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+   "licencia": "MIT",
+   "licencia_fuente": "https://huggingface.co/dropbox-dash/faster-whisper-large-v3-turbo",
+   "licencia_pesos_origen": "OpenAI Whisper: código y pesos bajo MIT (https://github.com/openai/whisper#license)",
+   "ram_gb": 3.5,
+   "velocidad": 2,
+   "calidad": 5,
+   "nota": "Alta calidad y más rápido que large-v3. Necesita CPU potente (8+ núcleos).",
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 1445,
+     "git_sha1": "284b65fb822d8d95331b288fc2af14bc28ce3db7"
+    },
+    {
+     "path": "config.json",
+     "size": 2263,
+     "git_sha1": "0351d1d6870005e865747b781b5d7c23ea0459cd"
+    },
+    {
+     "path": "model.bin",
+     "size": 1617884929,
+     "sha256": "e76620f83d5f5b69efd3d87e3dc180c1bd21df9fbebacfd4335e5e1efcc018da"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 340,
+     "git_sha1": "931c77a740890c46365c7ae0c9d350ba3cca908f"
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 2710337,
+     "git_sha1": "17456db595adc78a973f97d69d8cb50bc87c0b1c"
+    },
+    {
+     "path": "vocabulary.json",
+     "size": 1068114,
+     "git_sha1": "0adcd01e7c237205d593b707e66dd5d7bc785d2d"
+    }
+   ]
+  },
+  {
+   "id": "whisper-large-v3",
+   "nombre": "Whisper large-v3",
+   "repo": "Systran/faster-whisper-large-v3",
+   "revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+   "licencia": "MIT",
+   "licencia_fuente": "https://huggingface.co/Systran/faster-whisper-large-v3",
+   "licencia_pesos_origen": "OpenAI Whisper: código y pesos bajo MIT (https://github.com/openai/whisper#license)",
+   "ram_gb": 5.5,
+   "velocidad": 1,
+   "calidad": 5,
+   "nota": "Máxima calidad, muy lento en CPU. No recomendado para tiempo real sin GPU.",
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 2052,
+     "git_sha1": "a84bfa7f20cac02ea5a99efa5eaf687ad58c1caf"
+    },
+    {
+     "path": "config.json",
+     "size": 2394,
+     "git_sha1": "75336feae814999bae6ccccdecf177639ffc6f9d"
+    },
+    {
+     "path": "model.bin",
+     "size": 3087284237,
+     "sha256": "69f74147e3334731bc3a76048724833325d2ec74642fb52620eda87352e3d4f1"
+    },
+    {
+     "path": "preprocessor_config.json",
+     "size": 340,
+     "git_sha1": "931c77a740890c46365c7ae0c9d350ba3cca908f"
+    },
+    {
+     "path": "tokenizer.json",
+     "size": 2480617,
+     "git_sha1": "3a5e2ba63acdcac9a19ba56cf9bd27f185bfff61"
+    },
+    {
+     "path": "vocabulary.json",
+     "size": 1068114,
+     "git_sha1": "0adcd01e7c237205d593b707e66dd5d7bc785d2d"
+    }
+   ]
+  }
+ ],
+ "traduccion": [
+  {
+   "id": "opus-mt-en-es",
+   "repo": "Helsinki-NLP/opus-mt-en-es",
+   "revision": "5bc4493d463cf000c1f0b50f8d56886a392ed4ab",
+   "licencia": "Apache-2.0",
+   "licencia_fuente": "https://huggingface.co/Helsinki-NLP/opus-mt-en-es",
+   "atribucion": "OPUS-MT, Language Technology Research Group, Universidad de Helsinki (Tiedemann y Thottingal, 2020)",
+   "pares": [
+    {
+     "origen": "en",
+     "destino": "es",
+     "prefijo": null
+    }
+   ],
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 2401,
+     "git_sha1": "9135c92118ca40a565e7a617a2ae23153f651cfd"
+    },
+    {
+     "path": "config.json",
+     "size": 1473,
+     "git_sha1": "c40dc3af1603bdbca3388970914022f4abb81f7f"
+    },
+    {
+     "path": "generation_config.json",
+     "size": 293,
+     "git_sha1": "f07859fcab98712b231d115475990a962eebc851"
+    },
+    {
+     "path": "pytorch_model.bin",
+     "size": 312087523,
+     "sha256": "befce0f620e8e63f83bbb7f0818eb51d541cba28057a7cc14b00466d85c4994c"
+    },
+    {
+     "path": "source.spm",
+     "size": 801636,
+     "git_sha1": "6dc92ba66940f622779f82c376066c2c46bbad12"
+    },
+    {
+     "path": "target.spm",
+     "size": 825924,
+     "git_sha1": "2dfb31564bc31c8fbc65c8bfa8cc201fbbf45e44"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 44,
+     "git_sha1": "159d739c93118ec73b1a90a6045b636928fcce95"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1590040,
+     "git_sha1": "d2c5a0f1ab2bb3a752894b854150c358f8c682f9"
+    }
+   ]
+  },
+  {
+   "id": "opus-mt-es-en",
+   "repo": "Helsinki-NLP/opus-mt-es-en",
+   "revision": "c96e2c5399ebfae4fc43d9669556b9afa74bb69d",
+   "licencia": "Apache-2.0",
+   "licencia_fuente": "https://huggingface.co/Helsinki-NLP/opus-mt-es-en",
+   "atribucion": "OPUS-MT, Language Technology Research Group, Universidad de Helsinki (Tiedemann y Thottingal, 2020)",
+   "pares": [
+    {
+     "origen": "es",
+     "destino": "en",
+     "prefijo": null
+    }
+   ],
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 2427,
+     "git_sha1": "79220174aef949d659cf27ce866ed7541c470779"
+    },
+    {
+     "path": "config.json",
+     "size": 1438,
+     "git_sha1": "03e24f5988fe1a2b9bcf9f3bbebc9bc3b4e2ac1a"
+    },
+    {
+     "path": "generation_config.json",
+     "size": 293,
+     "git_sha1": "f07859fcab98712b231d115475990a962eebc851"
+    },
+    {
+     "path": "pytorch_model.bin",
+     "size": 312087523,
+     "sha256": "586a4e69e0804459ac7c176a5dc76852652100d9af1ee0db796de719899a5deb"
+    },
+    {
+     "path": "source.spm",
+     "size": 825924,
+     "git_sha1": "2dfb31564bc31c8fbc65c8bfa8cc201fbbf45e44"
+    },
+    {
+     "path": "target.spm",
+     "size": 801636,
+     "git_sha1": "6dc92ba66940f622779f82c376066c2c46bbad12"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 44,
+     "git_sha1": "8325c8e127f51a74de059c5db69becaf36971327"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1590040,
+     "git_sha1": "d2c5a0f1ab2bb3a752894b854150c358f8c682f9"
+    }
+   ]
+  },
+  {
+   "id": "opus-mt-en-fr",
+   "repo": "Helsinki-NLP/opus-mt-en-fr",
+   "revision": "dd7f6540a7a48a7f4db59e5c0b9c42c8eea67f18",
+   "licencia": "Apache-2.0",
+   "licencia_fuente": "https://huggingface.co/Helsinki-NLP/opus-mt-en-fr",
+   "atribucion": "OPUS-MT, Language Technology Research Group, Universidad de Helsinki (Tiedemann y Thottingal, 2020)",
+   "pares": [
+    {
+     "origen": "en",
+     "destino": "fr",
+     "prefijo": null
+    }
+   ],
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 1209,
+     "git_sha1": "fad8f6c7b5c67443512b804362f2824c6afc21bb"
+    },
+    {
+     "path": "config.json",
+     "size": 1416,
+     "git_sha1": "1ca77a4a9305ea071d96dd12dbe7c69c3a224f8e"
+    },
+    {
+     "path": "generation_config.json",
+     "size": 293,
+     "git_sha1": "a76623f9e228ce241586c6dc0ede54b9674940a6"
+    },
+    {
+     "path": "pytorch_model.bin",
+     "size": 300827685,
+     "sha256": "cc1de10b49342ad2f33e06bc4474ddd6eaca278474903c4a8636ce15680d64de"
+    },
+    {
+     "path": "source.spm",
+     "size": 778395,
+     "git_sha1": "5b989d2ad3cc6596bef819b2ad755f3e06377476"
+    },
+    {
+     "path": "target.spm",
+     "size": 802397,
+     "git_sha1": "e95b99a0e1a115d0f27eb051c7afc5a2859f1630"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 42,
+     "git_sha1": "599f1c74f7e68d1351c801ef3557a03fd846d171"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1339166,
+     "git_sha1": "f12d2f5f9cddfc4b05dee175269d98cab8274c12"
+    }
+   ]
+  },
+  {
+   "id": "opus-mt-fr-en",
+   "repo": "Helsinki-NLP/opus-mt-fr-en",
+   "revision": "c4aed37b318c763fd177aa449b44e3b783cc6c02",
+   "licencia": "Apache-2.0",
+   "licencia_fuente": "https://huggingface.co/Helsinki-NLP/opus-mt-fr-en",
+   "atribucion": "OPUS-MT, Language Technology Research Group, Universidad de Helsinki (Tiedemann y Thottingal, 2020)",
+   "pares": [
+    {
+     "origen": "fr",
+     "destino": "en",
+     "prefijo": null
+    }
+   ],
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 1250,
+     "git_sha1": "f0f11f00680adb17493b4826ad6804191bfd22ed"
+    },
+    {
+     "path": "config.json",
+     "size": 1416,
+     "git_sha1": "e0e6fcaff8387b6648835ff3e326d5bc31b6e7bc"
+    },
+    {
+     "path": "generation_config.json",
+     "size": 293,
+     "git_sha1": "a76623f9e228ce241586c6dc0ede54b9674940a6"
+    },
+    {
+     "path": "model.safetensors",
+     "size": 300803608,
+     "sha256": "6e3837f34b903802c3d0d670362b997cee6e87584a1108eb3fa89e4625e4424a"
+    },
+    {
+     "path": "source.spm",
+     "size": 802397,
+     "git_sha1": "e95b99a0e1a115d0f27eb051c7afc5a2859f1630"
+    },
+    {
+     "path": "target.spm",
+     "size": 778395,
+     "git_sha1": "5b989d2ad3cc6596bef819b2ad755f3e06377476"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 42,
+     "git_sha1": "f760e5a21202d4bd42837aa777bcd2e9ee7eaffa"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1339166,
+     "git_sha1": "f12d2f5f9cddfc4b05dee175269d98cab8274c12"
+    }
+   ]
+  },
+  {
+   "id": "opus-mt-en-de",
+   "repo": "Helsinki-NLP/opus-mt-en-de",
+   "revision": "6183067f769a302e3861815543b9f312c71b0ca4",
+   "licencia": "CC-BY-4.0",
+   "licencia_fuente": "https://huggingface.co/Helsinki-NLP/opus-mt-en-de",
+   "atribucion": "OPUS-MT, Language Technology Research Group, Universidad de Helsinki (Tiedemann y Thottingal, 2020)",
+   "pares": [
+    {
+     "origen": "en",
+     "destino": "de",
+     "prefijo": null
+    }
+   ],
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 3312,
+     "git_sha1": "924fcbf5dd77fe2ba8de011a5d4a5172ad5443ff"
+    },
+    {
+     "path": "config.json",
+     "size": 1335,
+     "git_sha1": "0a49d3f4024d5ea51560d51f29d75722d794fb16"
+    },
+    {
+     "path": "generation_config.json",
+     "size": 293,
+     "git_sha1": "3d05a5bad924f2121cf5a006b36dfda02970289b"
+    },
+    {
+     "path": "pytorch_model.bin",
+     "size": 297928209,
+     "sha256": "da068344b1b0c20e6d4a8f77f48e06646b90d679029006b18579e68977206bdd"
+    },
+    {
+     "path": "source.spm",
+     "size": 768489,
+     "git_sha1": "e73d58f99c702eb1746e3dc55bc76255d7aa4a94"
+    },
+    {
+     "path": "target.spm",
+     "size": 796845,
+     "git_sha1": "9dd0d88081be8d75fbc029762329cc11bfad07b9"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 42,
+     "git_sha1": "c1fe32f77a961c887ae8266fbd92f4f583fe309a"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1273232,
+     "git_sha1": "0da41bcf74fa9a6af4855c7350e27819796d9ca9"
+    }
+   ]
+  },
+  {
+   "id": "opus-mt-de-en",
+   "repo": "Helsinki-NLP/opus-mt-de-en",
+   "revision": "1a922f3b32a8e809e17a47d4b32142d8105924e5",
+   "licencia": "Apache-2.0",
+   "licencia_fuente": "https://huggingface.co/Helsinki-NLP/opus-mt-de-en",
+   "atribucion": "OPUS-MT, Language Technology Research Group, Universidad de Helsinki (Tiedemann y Thottingal, 2020)",
+   "pares": [
+    {
+     "origen": "de",
+     "destino": "en",
+     "prefijo": null
+    }
+   ],
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 1372,
+     "git_sha1": "ec8135d74c5de4421e00ffcf4dee73f5d09d0554"
+    },
+    {
+     "path": "config.json",
+     "size": 1381,
+     "git_sha1": "7417e176589d903bb57420c5546287d810941afb"
+    },
+    {
+     "path": "generation_config.json",
+     "size": 293,
+     "git_sha1": "3d05a5bad924f2121cf5a006b36dfda02970289b"
+    },
+    {
+     "path": "pytorch_model.bin",
+     "size": 297928209,
+     "sha256": "e743c3070f61f477cb62fe95ef2c9be2e77f3e488cb6b8030ff8a19e8295c87d"
+    },
+    {
+     "path": "source.spm",
+     "size": 796845,
+     "git_sha1": "9dd0d88081be8d75fbc029762329cc11bfad07b9"
+    },
+    {
+     "path": "target.spm",
+     "size": 768489,
+     "git_sha1": "e73d58f99c702eb1746e3dc55bc76255d7aa4a94"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 42,
+     "git_sha1": "6dafd08e4b7bed18a02878f5384793168a8d079c"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1273232,
+     "git_sha1": "0da41bcf74fa9a6af4855c7350e27819796d9ca9"
+    }
+   ]
+  },
+  {
+   "id": "opus-mt-en-it",
+   "repo": "Helsinki-NLP/opus-mt-en-it",
+   "revision": "be5a254d936f1a8c8da080406ca582a6615e6658",
+   "licencia": "Apache-2.0",
+   "licencia_fuente": "https://huggingface.co/Helsinki-NLP/opus-mt-en-it",
+   "atribucion": "OPUS-MT, Language Technology Research Group, Universidad de Helsinki (Tiedemann y Thottingal, 2020)",
+   "pares": [
+    {
+     "origen": "en",
+     "destino": "it",
+     "prefijo": null
+    }
+   ],
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 895,
+     "git_sha1": "7b36bd630c620c3ff751d39181a3c766181e500b"
+    },
+    {
+     "path": "config.json",
+     "size": 1381,
+     "git_sha1": "357e2a3309ea1f2f00672cbcbffb37d84b957d02"
+    },
+    {
+     "path": "generation_config.json",
+     "size": 293,
+     "git_sha1": "f36cbff2c9209725124cc57e47f54f5172f03e80"
+    },
+    {
+     "path": "pytorch_model.bin",
+     "size": 342936789,
+     "sha256": "1decb91168d69a3018363d61bc7130155a2821f949e74a40b66788b5bc07d7d1"
+    },
+    {
+     "path": "source.spm",
+     "size": 789468,
+     "git_sha1": "219b146e0c09ea818d574ca669819a3b06a6077f"
+    },
+    {
+     "path": "target.spm",
+     "size": 813725,
+     "git_sha1": "760d8c46def0ffcd4979919b154d1b55cfd18a25"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 42,
+     "git_sha1": "bb92aa4c240f1a470df59f177b5fbac818886465"
+    },
+    {
+     "path": "vocab.json",
+     "size": 2351575,
+     "git_sha1": "58f5353f3414392f0e0476dab6e4f9d596f9cb6e"
+    }
+   ]
+  },
+  {
+   "id": "opus-mt-it-en",
+   "repo": "Helsinki-NLP/opus-mt-it-en",
+   "revision": "42556a0848fc726f4d27399f20b19ff6f01afe11",
+   "licencia": "Apache-2.0",
+   "licencia_fuente": "https://huggingface.co/Helsinki-NLP/opus-mt-it-en",
+   "atribucion": "OPUS-MT, Language Technology Research Group, Universidad de Helsinki (Tiedemann y Thottingal, 2020)",
+   "pares": [
+    {
+     "origen": "it",
+     "destino": "en",
+     "prefijo": null
+    }
+   ],
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 901,
+     "git_sha1": "87e484ee700b1137e2d2353649b5eb6d514f7df3"
+    },
+    {
+     "path": "config.json",
+     "size": 1381,
+     "git_sha1": "0b2a697183be5b2e2847f25cb9459bc9e104a082"
+    },
+    {
+     "path": "generation_config.json",
+     "size": 293,
+     "git_sha1": "fbaa060c3dfdd8c51368738840559dcd76f5597b"
+    },
+    {
+     "path": "pytorch_model.bin",
+     "size": 343642677,
+     "sha256": "7b16287e467858b369c477d39498427197500a6b477e3d76c2fbcc54d915d8f3"
+    },
+    {
+     "path": "source.spm",
+     "size": 813709,
+     "git_sha1": "63f2d0839d7c24ff7fda90a27bf5abd59a1c4df6"
+    },
+    {
+     "path": "target.spm",
+     "size": 789549,
+     "git_sha1": "2bf09de715e7d0a627fb9e11ca89b1d2839f1411"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 42,
+     "git_sha1": "7a6ac67b1a1d4b9aba6240feda1236c766ca8135"
+    },
+    {
+     "path": "vocab.json",
+     "size": 2369833,
+     "git_sha1": "853edcc2746b36e0a4a56947d22d013184400b0a"
+    }
+   ]
+  },
+  {
+   "id": "opus-mt-en-eu",
+   "repo": "Helsinki-NLP/opus-mt-en-eu",
+   "revision": "d0aea41286540e4bc3af139a58d1c7ab39725d1b",
+   "licencia": "Apache-2.0",
+   "licencia_fuente": "https://huggingface.co/Helsinki-NLP/opus-mt-en-eu",
+   "atribucion": "OPUS-MT, Language Technology Research Group, Universidad de Helsinki (Tiedemann y Thottingal, 2020)",
+   "pares": [
+    {
+     "origen": "en",
+     "destino": "eu",
+     "prefijo": null
+    }
+   ],
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 2066,
+     "git_sha1": "fc56d5ee3d7508a0a0c72fb43361d5675ad4b7e3"
+    },
+    {
+     "path": "config.json",
+     "size": 1394,
+     "git_sha1": "5dd92c30bf9d1e82f2b8bbb3f9a576d681e83522"
+    },
+    {
+     "path": "generation_config.json",
+     "size": 293,
+     "git_sha1": "0020032904953c1aae4f8783b79b19025fb84bf7"
+    },
+    {
+     "path": "pytorch_model.bin",
+     "size": 298307829,
+     "sha256": "8c4a072fb45407bc5047fc0bf94e81f075bb3c4d9f044cdb84639e9326c18511"
+    },
+    {
+     "path": "source.spm",
+     "size": 803204,
+     "git_sha1": "9fcf282dc80e0ddc22eeba1a69486d2a866820f7"
+    },
+    {
+     "path": "target.spm",
+     "size": 821504,
+     "git_sha1": "a4e0409f86ab2a3d3ee5ac4d51860fdaeeffc379"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 44,
+     "git_sha1": "16107402c53e8b413027ad44ba809d2023939c4b"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1310287,
+     "git_sha1": "5bde2e259ba5607a867bcda30356f382d4bf5355"
+    }
+   ]
+  },
+  {
+   "id": "opus-mt-eu-en",
+   "repo": "Helsinki-NLP/opus-mt-eu-en",
+   "revision": "91766ac1095dd39f9225a730a9c4fb4148f46648",
+   "licencia": "Apache-2.0",
+   "licencia_fuente": "https://huggingface.co/Helsinki-NLP/opus-mt-eu-en",
+   "atribucion": "OPUS-MT, Language Technology Research Group, Universidad de Helsinki (Tiedemann y Thottingal, 2020)",
+   "pares": [
+    {
+     "origen": "eu",
+     "destino": "en",
+     "prefijo": null
+    }
+   ],
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 818,
+     "git_sha1": "627defd3caaed9643e51898543adc9ae58df0847"
+    },
+    {
+     "path": "config.json",
+     "size": 1381,
+     "git_sha1": "59dd37498ff79069486eb30e346bed3eba12bde3"
+    },
+    {
+     "path": "generation_config.json",
+     "size": 293,
+     "git_sha1": "c0548f7686a139fdf68f7306ff36598490761821"
+    },
+    {
+     "path": "pytorch_model.bin",
+     "size": 298601265,
+     "sha256": "25994f1aa9ef33a17bb3c68645a2f63beffeba6e4c657df1685174340a517ed5"
+    },
+    {
+     "path": "source.spm",
+     "size": 818198,
+     "git_sha1": "0e41965973b964877e05c34d43f8b8c3fbd58140"
+    },
+    {
+     "path": "target.spm",
+     "size": 808423,
+     "git_sha1": "15818bce0cc287932aef5dfc427a5b7212065c7d"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 42,
+     "git_sha1": "a74887e48d11372eb01eeb487dc43efa1c8ae6aa"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1319629,
+     "git_sha1": "04a67f02e1505f9da3959e63a8ee37dbfb203d39"
+    }
+   ]
+  },
+  {
+   "id": "opus-mt-en-ROMANCE",
+   "repo": "Helsinki-NLP/opus-mt-en-ROMANCE",
+   "revision": "f8f3a28e8b6272d0ccc0290b832f699e154ae431",
+   "licencia": "Apache-2.0",
+   "licencia_fuente": "https://huggingface.co/Helsinki-NLP/opus-mt-en-ROMANCE",
+   "atribucion": "OPUS-MT, Language Technology Research Group, Universidad de Helsinki (Tiedemann y Thottingal, 2020)",
+   "pares": [
+    {
+     "origen": "en",
+     "destino": "pt",
+     "prefijo": ">>pt<<"
+    }
+   ],
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 2259,
+     "git_sha1": "d495bb785812934358a0edd760213c780af72927"
+    },
+    {
+     "path": "config.json",
+     "size": 1403,
+     "git_sha1": "e2c7882d05248a3e47cfa69f3dc6d5cfd99a3c07"
+    },
+    {
+     "path": "generation_config.json",
+     "size": 293,
+     "git_sha1": "f07859fcab98712b231d115475990a962eebc851"
+    },
+    {
+     "path": "pytorch_model.bin",
+     "size": 312087009,
+     "sha256": "e64d119b5cb4d2baad0e54176c36f9a9cf3190bd2876484a2638dadcc8b1855a"
+    },
+    {
+     "path": "source.spm",
+     "size": 779155,
+     "git_sha1": "374d7ff9919fcec9babf8dc63d35fe160e45cdfa"
+    },
+    {
+     "path": "target.spm",
+     "size": 799001,
+     "git_sha1": "a7a8f69a1d8d59cd6c3bd431844a474337946963"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 265,
+     "git_sha1": "1bbe7c27420449a8cb00ee2a920ca5517844f18e"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1457360,
+     "git_sha1": "f2ae57869fb8faf924896c53b525b29b2f636178"
+    }
+   ]
+  },
+  {
+   "id": "opus-mt-ROMANCE-en",
+   "repo": "Helsinki-NLP/opus-mt-ROMANCE-en",
+   "revision": "e9ca9975e3972afd80732f08ce01d3a1339f47f8",
+   "licencia": "Apache-2.0",
+   "licencia_fuente": "https://huggingface.co/Helsinki-NLP/opus-mt-ROMANCE-en",
+   "atribucion": "OPUS-MT, Language Technology Research Group, Universidad de Helsinki (Tiedemann y Thottingal, 2020)",
+   "pares": [
+    {
+     "origen": "pt",
+     "destino": "en",
+     "prefijo": null
+    }
+   ],
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 2155,
+     "git_sha1": "b6ab6ea576a616a1474217dfa4a364d38c527799"
+    },
+    {
+     "path": "config.json",
+     "size": 1366,
+     "git_sha1": "d53a30938309af55bb3dc44e59034a3acfd620ba"
+    },
+    {
+     "path": "generation_config.json",
+     "size": 293,
+     "git_sha1": "f07859fcab98712b231d115475990a962eebc851"
+    },
+    {
+     "path": "pytorch_model.bin",
+     "size": 312087009,
+     "sha256": "9d77bbbd43a214959e027ffc8713fbe31f8609d14827fba645f1361ca20a6f3a"
+    },
+    {
+     "path": "source.spm",
+     "size": 800087,
+     "git_sha1": "9080d95ae1341be221ff48919ea4a362970ac9a0"
+    },
+    {
+     "path": "target.spm",
+     "size": 779494,
+     "git_sha1": "090397efd72233e61e84abe704ff4d3146f451db"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 265,
+     "git_sha1": "87cd76224ab570a3aadf39215a6344011b170e4e"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1460304,
+     "git_sha1": "da7a7e613f68cd0373521753d65267e3ae6c345f"
+    }
+   ]
+  },
+  {
+   "id": "opus-mt-es-fr",
+   "repo": "Helsinki-NLP/opus-mt-es-fr",
+   "revision": "f8be65b3aff01c69f3b9092a4ff81b873612140d",
+   "licencia": "Apache-2.0",
+   "licencia_fuente": "https://huggingface.co/Helsinki-NLP/opus-mt-es-fr",
+   "atribucion": "OPUS-MT, Language Technology Research Group, Universidad de Helsinki (Tiedemann y Thottingal, 2020)",
+   "pares": [
+    {
+     "origen": "es",
+     "destino": "fr",
+     "prefijo": null
+    }
+   ],
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 1102,
+     "git_sha1": "c317cf4490b7d4e5d941e236c000a7182dbffb6a"
+    },
+    {
+     "path": "config.json",
+     "size": 1381,
+     "git_sha1": "b26fdbe5b8d980d144ccd5993c0855a5bcd98c17"
+    },
+    {
+     "path": "generation_config.json",
+     "size": 293,
+     "git_sha1": "66c092e1472da12487957c4bdcb82e1d1d0e56ee"
+    },
+    {
+     "path": "pytorch_model.bin",
+     "size": 332239713,
+     "sha256": "37226bb03be2b05abcc98885a861b32ad2fbe59c4de46dd31f41cd3e864c03ee"
+    },
+    {
+     "path": "source.spm",
+     "size": 818689,
+     "git_sha1": "df63139006402c463b4bfd91fb7af2676bb112b2"
+    },
+    {
+     "path": "target.spm",
+     "size": 811963,
+     "git_sha1": "68fad72b593bd650fe7f70d0857a06a2def68a1d"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 42,
+     "git_sha1": "0d56e55f2e3815f25fc5355907e7ce56fadd9f42"
+    },
+    {
+     "path": "vocab.json",
+     "size": 2337705,
+     "git_sha1": "acfd2f2449beaa82b296323f2063edccea018081"
+    }
+   ]
+  },
+  {
+   "id": "opus-mt-fr-es",
+   "repo": "Helsinki-NLP/opus-mt-fr-es",
+   "revision": "f4263aff464dbfb2650a4b1793baf6f82b91ae91",
+   "licencia": "Apache-2.0",
+   "licencia_fuente": "https://huggingface.co/Helsinki-NLP/opus-mt-fr-es",
+   "atribucion": "OPUS-MT, Language Technology Research Group, Universidad de Helsinki (Tiedemann y Thottingal, 2020)",
+   "pares": [
+    {
+     "origen": "fr",
+     "destino": "es",
+     "prefijo": null
+    }
+   ],
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 1102,
+     "git_sha1": "a71be4e367cd66c7bb83a2108e8d216ec9961973"
+    },
+    {
+     "path": "config.json",
+     "size": 1381,
+     "git_sha1": "1ceb0d5e223bd6311e379edfa07b8e2cc9166503"
+    },
+    {
+     "path": "generation_config.json",
+     "size": 293,
+     "git_sha1": "66c092e1472da12487957c4bdcb82e1d1d0e56ee"
+    },
+    {
+     "path": "pytorch_model.bin",
+     "size": 332239713,
+     "sha256": "d555cd1d93ef071867267e12f08aaaa548f64580a1d8ee65019906111c4e4ae7"
+    },
+    {
+     "path": "source.spm",
+     "size": 811963,
+     "git_sha1": "68fad72b593bd650fe7f70d0857a06a2def68a1d"
+    },
+    {
+     "path": "target.spm",
+     "size": 818689,
+     "git_sha1": "df63139006402c463b4bfd91fb7af2676bb112b2"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 42,
+     "git_sha1": "f8c1c4e821b25eeb0659a5ca3f0586e902767642"
+    },
+    {
+     "path": "vocab.json",
+     "size": 2337705,
+     "git_sha1": "acfd2f2449beaa82b296323f2063edccea018081"
+    }
+   ]
+  },
+  {
+   "id": "opus-mt-es-de",
+   "repo": "Helsinki-NLP/opus-mt-es-de",
+   "revision": "77bd27c5e41c7472be7dd49de96ccc2bec854b55",
+   "licencia": "Apache-2.0",
+   "licencia_fuente": "https://huggingface.co/Helsinki-NLP/opus-mt-es-de",
+   "atribucion": "OPUS-MT, Language Technology Research Group, Universidad de Helsinki (Tiedemann y Thottingal, 2020)",
+   "pares": [
+    {
+     "origen": "es",
+     "destino": "de",
+     "prefijo": null
+    }
+   ],
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 818,
+     "git_sha1": "f4c8cb76ba7a1e0efa7cb795fe27ed616e957db3"
+    },
+    {
+     "path": "config.json",
+     "size": 1381,
+     "git_sha1": "7f8009ba2717cc638339ed6da10f77f536bcb693"
+    },
+    {
+     "path": "generation_config.json",
+     "size": 293,
+     "git_sha1": "f98da88b4b0a275614f51357591739762a6b1e8b"
+    },
+    {
+     "path": "pytorch_model.bin",
+     "size": 304494609,
+     "sha256": "323df13eddfaf34dfd47a6c0015cfd7ad43fcd8d0a702d2af342d8542703320f"
+    },
+    {
+     "path": "source.spm",
+     "size": 818345,
+     "git_sha1": "bdba82aab2dbdc104e2ac2b0a2ab2d4d9d11bdb7"
+    },
+    {
+     "path": "target.spm",
+     "size": 828663,
+     "git_sha1": "5c155f09be77af15356f445fe789cbac68726750"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 42,
+     "git_sha1": "095befa5b849109ecbf9b22d52b019a03e5a394f"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1465772,
+     "git_sha1": "45f88ee2cd64fd8c7fb793dc4824097073b294a1"
+    }
+   ]
+  },
+  {
+   "id": "opus-mt-de-es",
+   "repo": "Helsinki-NLP/opus-mt-de-es",
+   "revision": "0c0187af74abb222c9d53a672e41dec7dc867b3f",
+   "licencia": "Apache-2.0",
+   "licencia_fuente": "https://huggingface.co/Helsinki-NLP/opus-mt-de-es",
+   "atribucion": "OPUS-MT, Language Technology Research Group, Universidad de Helsinki (Tiedemann y Thottingal, 2020)",
+   "pares": [
+    {
+     "origen": "de",
+     "destino": "es",
+     "prefijo": null
+    }
+   ],
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 818,
+     "git_sha1": "1519b4e2cdd36b02d5576c99d75d069ed73cce2e"
+    },
+    {
+     "path": "config.json",
+     "size": 1381,
+     "git_sha1": "7eae387e76d9930d644a250ba780aec7cd9139a3"
+    },
+    {
+     "path": "generation_config.json",
+     "size": 293,
+     "git_sha1": "f98da88b4b0a275614f51357591739762a6b1e8b"
+    },
+    {
+     "path": "pytorch_model.bin",
+     "size": 304494609,
+     "sha256": "30c7fea1c1e773786404f7a7cdd0ce9d7a607153efde36d44d6fe11dbf916ba7"
+    },
+    {
+     "path": "source.spm",
+     "size": 828663,
+     "git_sha1": "5c155f09be77af15356f445fe789cbac68726750"
+    },
+    {
+     "path": "target.spm",
+     "size": 818345,
+     "git_sha1": "bdba82aab2dbdc104e2ac2b0a2ab2d4d9d11bdb7"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 42,
+     "git_sha1": "e236787bdfd339281715c59fa80dffa91c4f86c0"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1465772,
+     "git_sha1": "45f88ee2cd64fd8c7fb793dc4824097073b294a1"
+    }
+   ]
+  },
+  {
+   "id": "opus-mt-es-it",
+   "repo": "Helsinki-NLP/opus-mt-es-it",
+   "revision": "fceafc8047ea894bc73639e43638677ce8084ee4",
+   "licencia": "Apache-2.0",
+   "licencia_fuente": "https://huggingface.co/Helsinki-NLP/opus-mt-es-it",
+   "atribucion": "OPUS-MT, Language Technology Research Group, Universidad de Helsinki (Tiedemann y Thottingal, 2020)",
+   "pares": [
+    {
+     "origen": "es",
+     "destino": "it",
+     "prefijo": null
+    }
+   ],
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 818,
+     "git_sha1": "17647e6e7600ebdd122d18d61f1dfd208fbebae2"
+    },
+    {
+     "path": "config.json",
+     "size": 1381,
+     "git_sha1": "6bd598a77092c47fa6b1c9d0c889c40a67671f9a"
+    },
+    {
+     "path": "generation_config.json",
+     "size": 293,
+     "git_sha1": "db1cdf21a52ea972f3a55d9906c253875c77eeee"
+    },
+    {
+     "path": "pytorch_model.bin",
+     "size": 299836569,
+     "sha256": "836244f7c137264c396d23277720365bfba2d705de9b965acbcc4ed7065ec088"
+    },
+    {
+     "path": "source.spm",
+     "size": 818750,
+     "git_sha1": "5ddd2ffdcabaf367b19a7edc0e67d56b5bb6a056"
+    },
+    {
+     "path": "target.spm",
+     "size": 813114,
+     "git_sha1": "c9d4fcdcbf0ad0d213175534f3b168a4e9f498df"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 42,
+     "git_sha1": "f4540b61279288d5c50ffb6746334de35e91b0d8"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1416328,
+     "git_sha1": "d502cb7436cb6b8eea3ac6db8aa748256635b21a"
+    }
+   ]
+  },
+  {
+   "id": "opus-mt-it-es",
+   "repo": "Helsinki-NLP/opus-mt-it-es",
+   "revision": "bf60834fa2d3999a6bedf4f3ea27bd9e4daa6407",
+   "licencia": "Apache-2.0",
+   "licencia_fuente": "https://huggingface.co/Helsinki-NLP/opus-mt-it-es",
+   "atribucion": "OPUS-MT, Language Technology Research Group, Universidad de Helsinki (Tiedemann y Thottingal, 2020)",
+   "pares": [
+    {
+     "origen": "it",
+     "destino": "es",
+     "prefijo": null
+    }
+   ],
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 818,
+     "git_sha1": "56f85ed22bbed651f8a0ad7648553df42d09d4b3"
+    },
+    {
+     "path": "config.json",
+     "size": 1381,
+     "git_sha1": "1dfd058386e55d9a806f46afa760b46ca9a31d0c"
+    },
+    {
+     "path": "generation_config.json",
+     "size": 293,
+     "git_sha1": "d23767303f1dbad9d8fbf1ae37ec8fcd6234a6e6"
+    },
+    {
+     "path": "pytorch_model.bin",
+     "size": 299836569,
+     "sha256": "211055bbd51ab329854465844be40265540819e535554a2520a22b2d2c8772e8"
+    },
+    {
+     "path": "source.spm",
+     "size": 813114,
+     "git_sha1": "c9d4fcdcbf0ad0d213175534f3b168a4e9f498df"
+    },
+    {
+     "path": "target.spm",
+     "size": 818750,
+     "git_sha1": "5ddd2ffdcabaf367b19a7edc0e67d56b5bb6a056"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 42,
+     "git_sha1": "ca306516ceed91e2a49bbf74ba70c2c146d07f1c"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1416328,
+     "git_sha1": "d502cb7436cb6b8eea3ac6db8aa748256635b21a"
+    }
+   ]
+  },
+  {
+   "id": "opus-mt-es-eu",
+   "repo": "Helsinki-NLP/opus-mt-es-eu",
+   "revision": "21aafb977000eeb5be975672b17a3775fc2aa9c7",
+   "licencia": "Apache-2.0",
+   "licencia_fuente": "https://huggingface.co/Helsinki-NLP/opus-mt-es-eu",
+   "atribucion": "OPUS-MT, Language Technology Research Group, Universidad de Helsinki (Tiedemann y Thottingal, 2020)",
+   "pares": [
+    {
+     "origen": "es",
+     "destino": "eu",
+     "prefijo": null
+    }
+   ],
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 2055,
+     "git_sha1": "b762c0ff95261e59935084e6996bbefa3d28866a"
+    },
+    {
+     "path": "config.json",
+     "size": 1394,
+     "git_sha1": "8d8ae0a034aac5bc00176d9391cbe2d8d59715b3"
+    },
+    {
+     "path": "generation_config.json",
+     "size": 293,
+     "git_sha1": "dbe7a9cdd6745f4e68bf21c800bda4576bc83bb7"
+    },
+    {
+     "path": "pytorch_model.bin",
+     "size": 297844077,
+     "sha256": "ac7add4d867899ce8b251d291a3942adc06ff22876241bc9726d58bb6c4f81ac"
+    },
+    {
+     "path": "source.spm",
+     "size": 834380,
+     "git_sha1": "f21093ca81429be52aa7639a90ff81db887f70c0"
+    },
+    {
+     "path": "target.spm",
+     "size": 825362,
+     "git_sha1": "d5008ae48192c061f4180d8fed47641b95fffa77"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 44,
+     "git_sha1": "04080ea0bf87624bb35a09ed4eca5b1e37236352"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1370368,
+     "git_sha1": "4b95781711de167fd79906b6cf283fe2bcceeeec"
+    }
+   ]
+  },
+  {
+   "id": "opus-mt-eu-es",
+   "repo": "Helsinki-NLP/opus-mt-eu-es",
+   "revision": "a9973c01fe81a2208ab99b8a3b29d4c678caed30",
+   "licencia": "Apache-2.0",
+   "licencia_fuente": "https://huggingface.co/Helsinki-NLP/opus-mt-eu-es",
+   "atribucion": "OPUS-MT, Language Technology Research Group, Universidad de Helsinki (Tiedemann y Thottingal, 2020)",
+   "pares": [
+    {
+     "origen": "eu",
+     "destino": "es",
+     "prefijo": null
+    }
+   ],
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 2081,
+     "git_sha1": "db27030f304379fc772e810bab71318c9d813f68"
+    },
+    {
+     "path": "config.json",
+     "size": 1394,
+     "git_sha1": "fa386a6bd41ddaa4f4bea97e4549c3b904da170c"
+    },
+    {
+     "path": "generation_config.json",
+     "size": 293,
+     "git_sha1": "dbe7a9cdd6745f4e68bf21c800bda4576bc83bb7"
+    },
+    {
+     "path": "pytorch_model.bin",
+     "size": 297844077,
+     "sha256": "b55e6ab8ee02cc0d97f73767470ae1008519593bd1b13824b800aa20fa8a73cc"
+    },
+    {
+     "path": "source.spm",
+     "size": 825362,
+     "git_sha1": "d5008ae48192c061f4180d8fed47641b95fffa77"
+    },
+    {
+     "path": "target.spm",
+     "size": 834380,
+     "git_sha1": "f21093ca81429be52aa7639a90ff81db887f70c0"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 44,
+     "git_sha1": "dd130a225800218d9db9ea71d4fe2476c2d59135"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1370368,
+     "git_sha1": "4b95781711de167fd79906b6cf283fe2bcceeeec"
+    }
+   ]
+  },
+  {
+   "id": "opus-mt-fr-de",
+   "repo": "Helsinki-NLP/opus-mt-fr-de",
+   "revision": "db80d261062d75a60e1d4897f13673313a33d50b",
+   "licencia": "Apache-2.0",
+   "licencia_fuente": "https://huggingface.co/Helsinki-NLP/opus-mt-fr-de",
+   "atribucion": "OPUS-MT, Language Technology Research Group, Universidad de Helsinki (Tiedemann y Thottingal, 2020)",
+   "pares": [
+    {
+     "origen": "fr",
+     "destino": "de",
+     "prefijo": null
+    }
+   ],
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 1209,
+     "git_sha1": "65319f06b74c93e53bb37033dbf662fa328d6e38"
+    },
+    {
+     "path": "config.json",
+     "size": 1381,
+     "git_sha1": "0ede7d0de278fe798407f66d4f611ef308ae9d65"
+    },
+    {
+     "path": "generation_config.json",
+     "size": 293,
+     "git_sha1": "0b5a2a633e87de620050b3cb76ddf130cf3d9600"
+    },
+    {
+     "path": "pytorch_model.bin",
+     "size": 304190913,
+     "sha256": "778b7fd12e02949ecedef012f23f9fe8736c66b2e1ef2b5bc9db2bf4c9ba7112"
+    },
+    {
+     "path": "source.spm",
+     "size": 812399,
+     "git_sha1": "cbc015567f3926150096b7f3f950457a715b97af"
+    },
+    {
+     "path": "target.spm",
+     "size": 827737,
+     "git_sha1": "a79b293297cdd423189ef296edd4ed21b7500d6f"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 42,
+     "git_sha1": "6389426817d4054679a22308f36337c7c2d4ccc3"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1464136,
+     "git_sha1": "b32183440552ca7187264700c0a6db8c6f000825"
+    }
+   ]
+  },
+  {
+   "id": "opus-mt-de-fr",
+   "repo": "Helsinki-NLP/opus-mt-de-fr",
+   "revision": "2b4fe242d21e50e89d2917fa4d0b3616d157e339",
+   "licencia": "Apache-2.0",
+   "licencia_fuente": "https://huggingface.co/Helsinki-NLP/opus-mt-de-fr",
+   "atribucion": "OPUS-MT, Language Technology Research Group, Universidad de Helsinki (Tiedemann y Thottingal, 2020)",
+   "pares": [
+    {
+     "origen": "de",
+     "destino": "fr",
+     "prefijo": null
+    }
+   ],
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 1209,
+     "git_sha1": "6de336da17dee50834d2822a7899ff1b61db9114"
+    },
+    {
+     "path": "config.json",
+     "size": 1381,
+     "git_sha1": "1016354ed71bb7cc5c9ac0cfc5a6ecfa36197d45"
+    },
+    {
+     "path": "generation_config.json",
+     "size": 293,
+     "git_sha1": "0b5a2a633e87de620050b3cb76ddf130cf3d9600"
+    },
+    {
+     "path": "pytorch_model.bin",
+     "size": 304190913,
+     "sha256": "4546983124cbbffe67181fa43e55f69949c96a2bdad281958718f1efa207f096"
+    },
+    {
+     "path": "source.spm",
+     "size": 827737,
+     "git_sha1": "a79b293297cdd423189ef296edd4ed21b7500d6f"
+    },
+    {
+     "path": "target.spm",
+     "size": 812399,
+     "git_sha1": "cbc015567f3926150096b7f3f950457a715b97af"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 42,
+     "git_sha1": "2e7e4de3efb8845dbc93dcededb8535b796b0627"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1464136,
+     "git_sha1": "b32183440552ca7187264700c0a6db8c6f000825"
+    }
+   ]
+  },
+  {
+   "id": "opus-mt-de-it",
+   "repo": "Helsinki-NLP/opus-mt-de-it",
+   "revision": "9038fd00f2ee9f1671c14f5be664477f78222c39",
+   "licencia": "Apache-2.0",
+   "licencia_fuente": "https://huggingface.co/Helsinki-NLP/opus-mt-de-it",
+   "atribucion": "OPUS-MT, Language Technology Research Group, Universidad de Helsinki (Tiedemann y Thottingal, 2020)",
+   "pares": [
+    {
+     "origen": "de",
+     "destino": "it",
+     "prefijo": null
+    }
+   ],
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 818,
+     "git_sha1": "02496f97c04f7bbb8fe4e98251bdd1b8f8e1ad5a"
+    },
+    {
+     "path": "config.json",
+     "size": 1381,
+     "git_sha1": "99c7dac3789bfc0bdb4548ed04a55237b802040c"
+    },
+    {
+     "path": "generation_config.json",
+     "size": 293,
+     "git_sha1": "c801dfd1e8d3ecc882e34002c500aaacaa008e02"
+    },
+    {
+     "path": "pytorch_model.bin",
+     "size": 301552041,
+     "sha256": "6befb07d1ef59667525f49a7c0f49916b9817626a1d2eb687fbf83b2cdd9046f"
+    },
+    {
+     "path": "source.spm",
+     "size": 829341,
+     "git_sha1": "f5c8b95623463ccf7a97135c6c1f87c89ff3d6d5"
+    },
+    {
+     "path": "target.spm",
+     "size": 814042,
+     "git_sha1": "71a8e46a09cdd96eb586acd72dcf9dfdc3b19fd4"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 42,
+     "git_sha1": "00558dc6362c7d1136b1aed1d8037a83eb5a9cdc"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1388022,
+     "git_sha1": "a2046e6fe67a5df102515d97192e4187c3da15e4"
+    }
+   ]
+  },
+  {
+   "id": "opus-mt-it-de",
+   "repo": "Helsinki-NLP/opus-mt-it-de",
+   "revision": "11728e1aafacde290f2a1fbe2bc7357486ac3a7f",
+   "licencia": "Apache-2.0",
+   "licencia_fuente": "https://huggingface.co/Helsinki-NLP/opus-mt-it-de",
+   "atribucion": "OPUS-MT, Language Technology Research Group, Universidad de Helsinki (Tiedemann y Thottingal, 2020)",
+   "pares": [
+    {
+     "origen": "it",
+     "destino": "de",
+     "prefijo": null
+    }
+   ],
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 818,
+     "git_sha1": "35c3c532227c962e87f7abaeed1935f6f6d5ee07"
+    },
+    {
+     "path": "config.json",
+     "size": 1381,
+     "git_sha1": "c4ea9c53a4cc030722f90712974f6aa375294215"
+    },
+    {
+     "path": "generation_config.json",
+     "size": 293,
+     "git_sha1": "88785b342bf9b9f4fd0374571bc8e2d937d007be"
+    },
+    {
+     "path": "pytorch_model.bin",
+     "size": 301552041,
+     "sha256": "61a1d631be8f9f39472215c2c6dada2f1685c9514c7c00bec7fa928688a66009"
+    },
+    {
+     "path": "source.spm",
+     "size": 814042,
+     "git_sha1": "71a8e46a09cdd96eb586acd72dcf9dfdc3b19fd4"
+    },
+    {
+     "path": "target.spm",
+     "size": 829341,
+     "git_sha1": "f5c8b95623463ccf7a97135c6c1f87c89ff3d6d5"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 42,
+     "git_sha1": "09e3b1ccbe094be48b1cd0ad62731f7f7c939d9f"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1388022,
+     "git_sha1": "a2046e6fe67a5df102515d97192e4187c3da15e4"
+    }
+   ]
+  },
+  {
+   "id": "opus-mt-it-fr",
+   "repo": "Helsinki-NLP/opus-mt-it-fr",
+   "revision": "f28e1c68d3919d8e0759d8001bdfdd57aac73f8b",
+   "licencia": "Apache-2.0",
+   "licencia_fuente": "https://huggingface.co/Helsinki-NLP/opus-mt-it-fr",
+   "atribucion": "OPUS-MT, Language Technology Research Group, Universidad de Helsinki (Tiedemann y Thottingal, 2020)",
+   "pares": [
+    {
+     "origen": "it",
+     "destino": "fr",
+     "prefijo": null
+    }
+   ],
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 818,
+     "git_sha1": "57a8b98fe878b804a1777629becc74a5abf6326f"
+    },
+    {
+     "path": "config.json",
+     "size": 1381,
+     "git_sha1": "d0ddf10e90d3db9f73a0e07b50c63f2ecb15a5ac"
+    },
+    {
+     "path": "generation_config.json",
+     "size": 293,
+     "git_sha1": "07324348335c38a1f48115b683a3a05874630a4b"
+    },
+    {
+     "path": "pytorch_model.bin",
+     "size": 300493209,
+     "sha256": "302cad20b757c151c121fc49c6d696e87805638e72ee1f445d7f9c538534e672"
+    },
+    {
+     "path": "source.spm",
+     "size": 813967,
+     "git_sha1": "8624a15f358803de584e96076312818fa9d58a91"
+    },
+    {
+     "path": "target.spm",
+     "size": 813389,
+     "git_sha1": "5c750012ad5dd9bc3b019c68afbbadedde821c20"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 42,
+     "git_sha1": "bc2c7e369c4b3b5b4f5889d7e161e59a053ce3c2"
+    },
+    {
+     "path": "vocab.json",
+     "size": 1417263,
+     "git_sha1": "d654fb43d681de578b69c8407c3251dda3e9d56e"
+    }
+   ]
+  },
+  {
+   "id": "opus-mt-de-eu",
+   "repo": "Helsinki-NLP/opus-mt-de-eu",
+   "revision": "e1a82848486a6a7a64f3ff6c5fe72ec55aacc9aa",
+   "licencia": "Apache-2.0",
+   "licencia_fuente": "https://huggingface.co/Helsinki-NLP/opus-mt-de-eu",
+   "atribucion": "OPUS-MT, Language Technology Research Group, Universidad de Helsinki (Tiedemann y Thottingal, 2020)",
+   "pares": [
+    {
+     "origen": "de",
+     "destino": "eu",
+     "prefijo": null
+    }
+   ],
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 2065,
+     "git_sha1": "e8220fd7d0defb6884ca91c98e3ddfdd40f3c48a"
+    },
+    {
+     "path": "config.json",
+     "size": 1394,
+     "git_sha1": "fbd9440b88477438aec810efd8e65c35ac33387b"
+    },
+    {
+     "path": "generation_config.json",
+     "size": 293,
+     "git_sha1": "4393481bec675b0c8b08605fd8fd1faaf81de411"
+    },
+    {
+     "path": "pytorch_model.bin",
+     "size": 224197797,
+     "sha256": "a6c42062939a88ac7dc680106060e1861ad1670265971ec42fc863082a58ffe7"
+    },
+    {
+     "path": "source.spm",
+     "size": 449805,
+     "git_sha1": "b92916edccb8237f59c6ba921d0b822538d6b8b5"
+    },
+    {
+     "path": "target.spm",
+     "size": 449574,
+     "git_sha1": "9aa2ed3a868db3a416353b1cec0a52a3a0d46e55"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 44,
+     "git_sha1": "37814350fa478f07b641542bd91c19b7be440cbb"
+    },
+    {
+     "path": "vocab.json",
+     "size": 489529,
+     "git_sha1": "1ef5e482e4823d4a0eac86fd3bb3eb3d73737bf3"
+    }
+   ]
+  },
+  {
+   "id": "opus-mt-eu-de",
+   "repo": "Helsinki-NLP/opus-mt-eu-de",
+   "revision": "ea236b8f4c8ed475be7701d90816d70a40e2a4c9",
+   "licencia": "Apache-2.0",
+   "licencia_fuente": "https://huggingface.co/Helsinki-NLP/opus-mt-eu-de",
+   "atribucion": "OPUS-MT, Language Technology Research Group, Universidad de Helsinki (Tiedemann y Thottingal, 2020)",
+   "pares": [
+    {
+     "origen": "eu",
+     "destino": "de",
+     "prefijo": null
+    }
+   ],
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 2052,
+     "git_sha1": "96c992a4ea2ef5751110af8d4dfd0b794fa1ed55"
+    },
+    {
+     "path": "config.json",
+     "size": 1394,
+     "git_sha1": "5a65947f5633a71427474041d7ba7fd375c56a68"
+    },
+    {
+     "path": "generation_config.json",
+     "size": 293,
+     "git_sha1": "4393481bec675b0c8b08605fd8fd1faaf81de411"
+    },
+    {
+     "path": "pytorch_model.bin",
+     "size": 224197797,
+     "sha256": "62c72cc8f42dade424ff6347bee204499786f6c7ed357ebc1925e22f130db244"
+    },
+    {
+     "path": "source.spm",
+     "size": 449574,
+     "git_sha1": "9aa2ed3a868db3a416353b1cec0a52a3a0d46e55"
+    },
+    {
+     "path": "target.spm",
+     "size": 449805,
+     "git_sha1": "b92916edccb8237f59c6ba921d0b822538d6b8b5"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 44,
+     "git_sha1": "a855a1696b58ed63547efd7af6a1bcafb250e71d"
+    },
+    {
+     "path": "vocab.json",
+     "size": 489529,
+     "git_sha1": "1ef5e482e4823d4a0eac86fd3bb3eb3d73737bf3"
+    }
+   ]
+  },
+  {
+   "id": "opus-mt-itc-itc",
+   "repo": "Helsinki-NLP/opus-mt-itc-itc",
+   "revision": "2dfc6910a1de3a88e3446b55bc4cf1fcac2917c8",
+   "licencia": "Apache-2.0",
+   "licencia_fuente": "https://huggingface.co/Helsinki-NLP/opus-mt-itc-itc",
+   "atribucion": "OPUS-MT, Language Technology Research Group, Universidad de Helsinki (Tiedemann y Thottingal, 2020)",
+   "pares": [
+    {
+     "origen": "es",
+     "destino": "pt",
+     "prefijo": ">>por<<"
+    },
+    {
+     "origen": "pt",
+     "destino": "es",
+     "prefijo": ">>spa<<"
+    },
+    {
+     "origen": "fr",
+     "destino": "pt",
+     "prefijo": ">>por<<"
+    },
+    {
+     "origen": "pt",
+     "destino": "fr",
+     "prefijo": ">>fra<<"
+    },
+    {
+     "origen": "it",
+     "destino": "pt",
+     "prefijo": ">>por<<"
+    },
+    {
+     "origen": "pt",
+     "destino": "it",
+     "prefijo": ">>ita<<"
+    }
+   ],
+   "archivos": [
+    {
+     "path": "README.md",
+     "size": 11117,
+     "git_sha1": "ab31583672264508e15e4947398919ea8b1aa3b4"
+    },
+    {
+     "path": "config.json",
+     "size": 1396,
+     "git_sha1": "705edbca6366f45d7f54e4bffbf8314d478bb3dd"
+    },
+    {
+     "path": "generation_config.json",
+     "size": 293,
+     "git_sha1": "0fd19a926cb9c47e74984454d7d479ca316993a7"
+    },
+    {
+     "path": "pytorch_model.bin",
+     "size": 253699401,
+     "sha256": "fb9ce234f8fe2a30bb1631d0cc4567114ba361f71d68c9d6a46621273260f4dd"
+    },
+    {
+     "path": "source.spm",
+     "size": 798069,
+     "git_sha1": "fcd6f93be902907bd52c42a5c1aab6a7832c6fb7"
+    },
+    {
+     "path": "target.spm",
+     "size": 797934,
+     "git_sha1": "5793a7bc392ea205c4f0e54a4ce5ea3313966986"
+    },
+    {
+     "path": "tokenizer_config.json",
+     "size": 44,
+     "git_sha1": "b86ba446e2582bc0006782cade52470e1a936e6f"
+    },
+    {
+     "path": "vocab.json",
+     "size": 822788,
+     "git_sha1": "c854c7d6aaefbeb797642f3a9f1ea7c7f1b45cc1"
+    }
+   ]
+  }
+ ]
+}

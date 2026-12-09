@@ -1,0 +1,171 @@
+{
+ "id": "fisica",
+ "nombre": "Física",
+ "idiomas": [
+  "es",
+  "en"
+ ],
+ "licencia": "MIT (forma parte de esta aplicación)",
+ "terminos": [
+  {
+   "es": "movimiento rectilíneo uniforme",
+   "en": "uniform linear motion"
+  },
+  {
+   "es": "movimiento circular",
+   "en": "circular motion"
+  },
+  {
+   "es": "momento de inercia",
+   "en": "moment of inertia"
+  },
+  {
+   "es": "momento angular",
+   "en": "angular momentum"
+  },
+  {
+   "es": "momento lineal",
+   "en": "linear momentum"
+  },
+  {
+   "es": "leyes de Newton",
+   "en": "Newton's laws"
+  },
+  {
+   "es": "segunda ley de Newton",
+   "en": "Newton's second law"
+  },
+  {
+   "es": "energía cinética",
+   "en": "kinetic energy"
+  },
+  {
+   "es": "energía potencial",
+   "en": "potential energy"
+  },
+  {
+   "es": "aceleración de la gravedad",
+   "en": "gravitational acceleration"
+  },
+  {
+   "es": "coeficiente de rozamiento",
+   "en": "coefficient of friction"
+  },
+  {
+   "es": "rozamiento",
+   "en": "friction"
+  },
+  {
+   "es": "aceleración",
+   "en": "acceleration"
+  },
+  {
+   "es": "velocidad",
+   "en": "velocity"
+  },
+  {
+   "es": "fuerza",
+   "en": "force",
+   "es_plural": "fuerzas",
+   "en_plural": "forces"
+  },
+  {
+   "es": "masa",
+   "en": "mass"
+  },
+  {
+   "es": "peso",
+   "en": "weight"
+  },
+  {
+   "es": "inercia",
+   "en": "inertia"
+  },
+  {
+   "es": "gravedad",
+   "en": "gravity"
+  },
+  {
+   "es": "potencia",
+   "en": "power"
+  },
+  {
+   "es": "presión",
+   "en": "pressure"
+  },
+  {
+   "es": "densidad",
+   "en": "density"
+  },
+  {
+   "es": "termodinámica",
+   "en": "thermodynamics"
+  },
+  {
+   "es": "entropía",
+   "en": "entropy"
+  },
+  {
+   "es": "calor específico",
+   "en": "specific heat"
+  },
+  {
+   "es": "temperatura",
+   "en": "temperature"
+  },
+  {
+   "es": "longitud de onda",
+   "en": "wavelength"
+  },
+  {
+   "es": "onda",
+   "en": "wave",
+   "es_plural": "ondas",
+   "en_plural": "waves"
+  },
+  {
+   "es": "frecuencia",
+   "en": "frequency"
+  },
+  {
+   "es": "amplitud",
+   "en": "amplitude"
+  },
+  {
+   "es": "óptica",
+   "en": "optics"
+  },
+  {
+   "es": "refracción",
+   "en": "refraction"
+  },
+  {
+   "es": "reflexión",
+   "en": "reflection"
+  },
+  {
+   "es": "julio",
+   "en": "joule",
+   "es_plural": "julios",
+   "en_plural": "joules"
+  },
+  {
+   "es": "newton",
+   "en": "newton",
+   "es_plural": "newtons",
+   "en_plural": "newtons"
+  },
+  {
+   "es": "pascal",
+   "en": "pascal",
+   "es_plural": "pascales",
+   "en_plural": "pascals"
+  },
+  {
+   "es": "kilogramo",
+   "en": "kilogram",
+   "es_plural": "kilogramos",
+   "en_plural": "kilograms"
+  }
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "id": "mecanica",
+ "nombre": "Máquinas y fabricación mecánica",
+ "idiomas": [
+  "es",
+  "en"
+ ],
+ "licencia": "MIT (forma parte de esta aplicación)",
+ "terminos": [
+  {
+   "es": "máquina herramienta",
+   "en": "machine tool",
+   "es_plural": "máquinas herramienta",
+   "en_plural": "machine tools"
+  },
+  {
+   "es": "control numérico",
+   "en": "numerical control"
+  },
+  {
+   "es": "CNC",
+   "en": "CNC"
+  },
+  {
+   "es": "torno",
+   "en": "lathe",
+   "es_plural": "tornos",
+   "en_plural": "lathes"
+  },
+  {
+   "es": "fresadora",
+   "en": "milling machine",
+   "es_plural": "fresadoras",
+   "en_plural": "milling machines"
+  },
+  {
+   "es": "taladradora",
+   "en": "drilling machine",
+   "es_plural": "taladradoras",
+   "en_plural": "drilling machines"
+  },
+  {
+   "es": "rectificadora",
+   "en": "grinding machine",
+   "es_plural": "rectificadoras",
+   "en_plural": "grinding machines"
+  },
+  {
+   "es": "mecanizado",
+   "en": "machining"
+  },
+  {
+   "es": "arranque de viruta",
+   "en": "chip removal"
+  },
+  {
+   "es": "fresado",
+   "en": "milling"
+  },
+  {
+   "es": "torneado",
+   "en": "turning",
+   "solo_es": true
+  },
+  {
+   "es": "taladrado",
+   "en": "drilling"
+  },
+  {
+   "es": "roscado",
+   "en": "threading"
+  },
+  {
+   "es": "herramienta de corte",
+   "en": "cutting tool",
+   "es_plural": "herramientas de corte",
+   "en_plural": "cutting tools"
+  },
+  {
+   "es": "husillo",
+   "en": "spindle",
+   "es_plural": "husillos",
+   "en_plural": "spindles"
+  },
+  {
+   "es": "plato de garras",
+   "en": "chuck"
+  },
+  {
+   "es": "contrapunto",
+   "en": "tailstock"
+  },
+  {
+   "es": "bancada",
+   "en": "machine bed"
+  },
+  {
+   "es": "portaherramientas",
+   "en": "tool holder"
+  },
+  {
+   "es": "velocidad de corte",
+   "en": "cutting speed"
+  },
+  {
+   "es": "profundidad de pasada",
+   "en": "depth of cut"
+  },
+  {
+   "es": "velocidad de avance",
+   "en": "feed rate"
+  },
+  {
+   "es": "refrigerante",
+   "en": "coolant"
+  },
+  {
+   "es": "rodamiento",
+   "en": "bearing",
+   "es_plural": "rodamientos",
+   "en_plural": "bearings"
+  },
+  {
+   "es": "engranaje",
+   "en": "gear",
+   "es_plural": "engranajes",
+   "en_plural": "gears"
+  },
+  {
+   "es": "piñón",
+   "en": "pinion",
+   "es_plural": "piñones",
+   "en_plural": "pinions"
+  },
+  {
+   "es": "cremallera",
+   "en": "rack",
+   "solo_es": true
+  },
+  {
+   "es": "eje de transmisión",
+   "en": "drive shaft",
+   "es_plural": "ejes de transmisión",
+   "en_plural": "drive shafts"
+  },
+  {
+   "es": "correa de transmisión",
+   "en": "drive belt",
+   "es_plural": "correas de transmisión",
+   "en_plural": "drive belts"
+  },
+  {
+   "es": "reductor de velocidad",
+   "en": "speed reducer"
+  },
+  {
+   "es": "acoplamiento",
+   "en": "coupling",
+   "es_plural": "acoplamientos",
+   "en_plural": "couplings"
+  },
+  {
+   "es": "chaveta",
+   "en": "key",
+   "es_plural": "chavetas",
+   "en_plural": "keys",
+   "solo_es": true
+  },
+  {
+   "es": "pie de rey",
+   "en": "vernier caliper"
+  },
+  {
+   "es": "micrómetro",
+   "en": "micrometer",
+   "es_plural": "micrómetros",
+   "en_plural": "micrometers"
+  },
+  {
+   "es": "tolerancia",
+   "en": "tolerance",
+   "es_plural": "tolerancias",
+   "en_plural": "tolerances"
+  },
+  {
+   "es": "rugosidad",
+   "en": "surface roughness"
+  },
+  {
+   "es": "soldadura",
+   "en": "welding"
+  },
+  {
+   "es": "fundición",
+   "en": "casting"
+  },
+  {
+   "es": "forja",
+   "en": "forging"
+  },
+  {
+   "es": "estampado",
+   "en": "stamping"
+  },
+  {
+   "es": "plegado",
+   "en": "bending"
+  },
+  {
+   "es": "máquina manual",
+   "en": "manual machine",
+   "es_plural": "máquinas manuales",
+   "en_plural": "manual machines"
+  },
+  {
+   "es": "operario",
+   "en": "operator",
+   "es_plural": "operarios",
+   "en_plural": "operators",
+   "solo_es": true
+  },
+  {
+   "es": "taller",
+   "en": "workshop",
+   "es_plural": "talleres",
+   "en_plural": "workshops"
+  }
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "id": "matematicas",
+ "nombre": "Matemáticas",
+ "idiomas": [
+  "es",
+  "en"
+ ],
+ "licencia": "MIT (forma parte de esta aplicación)",
+ "terminos": [
+  {
+   "es": "ecuación diferencial",
+   "en": "differential equation",
+   "es_plural": "ecuaciones diferenciales",
+   "en_plural": "differential equations"
+  },
+  {
+   "es": "espacio vectorial",
+   "en": "vector space",
+   "es_plural": "espacios vectoriales",
+   "en_plural": "vector spaces"
+  },
+  {
+   "es": "autovalor",
+   "en": "eigenvalue",
+   "es_plural": "autovalores",
+   "en_plural": "eigenvalues"
+  },
+  {
+   "es": "autovector",
+   "en": "eigenvector",
+   "es_plural": "autovectores",
+   "en_plural": "eigenvectors"
+  },
+  {
+   "es": "determinante",
+   "en": "determinant",
+   "es_plural": "determinantes",
+   "en_plural": "determinants"
+  },
+  {
+   "es": "matriz",
+   "en": "matrix",
+   "es_plural": "matrices",
+   "en_plural": "matrices"
+  },
+  {
+   "es": "vector",
+   "en": "vector",
+   "es_plural": "vectores",
+   "en_plural": "vectors"
+  },
+  {
+   "es": "derivada",
+   "en": "derivative",
+   "es_plural": "derivadas",
+   "en_plural": "derivatives"
+  },
+  {
+   "es": "integral definida",
+   "en": "definite integral"
+  },
+  {
+   "es": "integral",
+   "en": "integral",
+   "es_plural": "integrales",
+   "en_plural": "integrals"
+  },
+  {
+   "es": "ecuación",
+   "en": "equation",
+   "es_plural": "ecuaciones",
+   "en_plural": "equations"
+  },
+  {
+   "es": "polinomio",
+   "en": "polynomial",
+   "es_plural": "polinomios",
+   "en_plural": "polynomials"
+  },
+  {
+   "es": "logaritmo",
+   "en": "logarithm",
+   "es_plural": "logaritmos",
+   "en_plural": "logarithms"
+  },
+  {
+   "es": "función exponencial",
+   "en": "exponential function"
+  },
+  {
+   "es": "trigonometría",
+   "en": "trigonometry"
+  },
+  {
+   "es": "seno",
+   "en": "sine"
+  },
+  {
+   "es": "coseno",
+   "en": "cosine"
+  },
+  {
+   "es": "tangente",
+   "en": "tangent"
+  },
+  {
+   "es": "hipotenusa",
+   "en": "hypotenuse"
+  },
+  {
+   "es": "teorema de Pitágoras",
+   "en": "Pythagorean theorem"
+  },
+  {
+   "es": "teorema",
+   "en": "theorem",
+   "es_plural": "teoremas",
+   "en_plural": "theorems"
+  },
+  {
+   "es": "demostración",
+   "en": "proof"
+  },
+  {
+   "es": "probabilidad",
+   "en": "probability"
+  },
+  {
+   "es": "estadística",
+   "en": "statistics"
+  },
+  {
+   "es": "media aritmética",
+   "en": "arithmetic mean"
+  },
+  {
+   "es": "desviación típica",
+   "en": "standard deviation"
+  },
+  {
+   "es": "varianza",
+   "en": "variance"
+  },
+  {
+   "es": "distribución normal",
+   "en": "normal distribution"
+  },
+  {
+   "es": "número complejo",
+   "en": "complex number",
+   "es_plural": "números complejos",
+   "en_plural": "complex numbers"
+  },
+  {
+   "es": "número primo",
+   "en": "prime number",
+   "es_plural": "números primos",
+   "en_plural": "prime numbers"
+  },
+  {
+   "es": "numerador",
+   "en": "numerator"
+  },
+  {
+   "es": "denominador",
+   "en": "denominator"
+  },
+  {
+   "es": "asíntota",
+   "en": "asymptote",
+   "es_plural": "asíntotas",
+   "en_plural": "asymptotes"
+  },
+  {
+   "es": "sucesión",
+   "en": "sequence",
+   "es_plural": "sucesiones",
+   "en_plural": "sequences"
+  },
+  {
+   "es": "serie",
+   "en": "series"
+  },
+  {
+   "es": "convergencia",
+   "en": "convergence"
+  },
+  {
+   "es": "eje de abscisas",
+   "en": "x-axis"
+  },
+  {
+   "es": "eje de ordenadas",
+   "en": "y-axis"
+  },
+  {
+   "es": "pendiente de la recta",
+   "en": "slope of the line"
+  },
+  {
+   "es": "máximo relativo",
+   "en": "local maximum"
+  },
+  {
+   "es": "mínimo relativo",
+   "en": "local minimum"
+  },
+  {
+   "es": "límite",
+   "en": "limit",
+   "es_plural": "límites",
+   "en_plural": "limits"
+  }
+ ]
+}
